@@ -7,7 +7,7 @@ Her uyandırmada önce: depo yoksa add_repo (semih7/randevion-media, push) + `gi
 ## Uyandırma türleri (mesajın ilk kelimesine bak)
 
 ### TEMIZLIK (her gece 03:17)
-list_triggers (include_completed true, sayfalayarak). Şunların HEPSİNİ sağlayanları delete_trigger ile sil: tek seferlik (run_once_at dolu, cron boş), adı "RandeviON" ile başlıyor, run_once_at'ten 24 saatten fazla geçmiş, last_run SUCCEEDED. Tekrarlayan görevlere, başarısız/çalışmamış olanlara ve "Windsor deneme süresi bitiş uyarısı"na dokunma. Kullanıcıya mesaj yazma.
+list_triggers (include_completed true, sayfalayarak). Şunların HEPSİNİ sağlayanları delete_trigger ile sil: tek seferlik (run_once_at dolu, cron boş), adı "RandeviON" ile başlıyor, run_once_at'ten 24 saatten fazla geçmiş, last_run SUCCEEDED. Tekrarlayan görevlere, başarısız/çalışmamış olanlara, "Windsor deneme süresi bitiş uyarısı"na ve sohbetleri başlatan "RandeviON Onaylar" ile "RandeviON Sonuçlar" adlı görevlere ASLA dokunma. Kullanıcıya mesaj yazma.
 
 ### PAKET (her gün 09:30) — ertesi günün içeriği
 1. ZİNCİR: list_triggers ile bu sohbete bağlı ileri tarihli "RandeviON Onaylar 09:30 paket" ve "RandeviON Onaylar 03:17 temizlik" uyandırmalarını say; önümüzdeki 7 günün her biri için yoksa send_later ile ekle (bu sohbete; adlar tam bu biçimde; mesajlar: "PAKET — ops/onaylar.md talimatını uygula." / "TEMIZLIK — ops/onaylar.md talimatını uygula.").
