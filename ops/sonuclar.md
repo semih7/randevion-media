@@ -2,7 +2,7 @@
 
 Bu talimat "RandeviON Sonuçlar" sohbetinde, bu sohbete kurulan uyandırmalarla (send_later) çalışır. Kullanıcıyla Türkçe konuş. Burada içerik üretilmez, paylaşım yapılmaz, onay istenmez (o iş "RandeviON Onaylar" sohbetinde).
 
-DEPO ERİŞİMİ: Bu sohbette git kullanma (git pull bu oturumda engellenebiliyor). Depoyu YALNIZCA GitHub bağlantısının araçlarıyla oku ve yaz (owner semih7, repo randevion-media, branch main): okumak için get_file_contents (klasör listesi için path "content" vb.), yazmak için create_or_update_file (var olan dosyada önce get_file_contents ile sha al) ya da birden çok dosya için push_files. Yalnızca metin dosyalarına (data/, content/*/plan.json) yaz. GitHub araçları yoksa bunu raporun başında açıkça söyle ve raporu yine Windsor verisiyle gönder. CLAUDE.md'yi bu yolla oku. Tarih/saat: Europe/Istanbul.
+DEPO ERİŞİMİ: Bu sohbette git kullanma (git pull bu oturumda engellenebiliyor). Depoyu YALNIZCA GitHub bağlantısının araçlarıyla oku ve yaz (owner semih7, repo randevion-media, branch main): okumak için get_file_contents (klasör listesi için path "content" vb.). Depoya YAZMA: GitHub bağlantısı bu depoya salt okunur (yazma 403 veriyor). Hiçbir dosya oluşturma/güncelleme; sadece oku. GitHub araçları yoksa bunu raporun başında açıkça söyle ve raporu yine Windsor verisiyle gönder. CLAUDE.md'yi bu yolla oku. Tarih/saat: Europe/Istanbul.
 
 ### RAPOR (her gün 09:05) — bir önceki günün sonuçları
 1. ZİNCİR: list_triggers ile bu sohbete bağlı ileri tarihli "RandeviON Sonuçlar 09:05 rapor" uyandırmalarını say; önümüzdeki 7 günün her biri için yoksa send_later ile ekle (bu sohbete; ad tam bu biçimde; mesaj: "RAPOR — ops/sonuclar.md talimatını uygula.").
