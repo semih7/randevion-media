@@ -22,27 +22,34 @@ RandeviON: Türkiye'de randevuyla çalışan işletmeler için web tabanlı onli
 ## Tasarım sistemi
 - `templates/base.css` (Outfit fontu, renkler): lacivert `#0A0F3D`, mor→mavi geçiş `#C04BF2 → #2563FF`, zemin lavanta `#F7F6FF`.
 - Örnekler (kullanıcı onayladı, stil referansı): `templates/examples/s1..s4.html` + `.jpg`, `templates/examples/reel.html`.
-- Story: 1080×1920 JPEG. Metin üst 230 px ve alt 300 px dışında. Altta logo + wordmark ("Randevi" + gradyan "ON") ve sağda `randevion.com.tr` (22:00 story'sinde `@randevion`).
+- Story: 1080×1920 JPEG. Metin üst 230 px ve alt 300 px dışında. Altta logo + wordmark ("Randevi" + gradyan "ON") ve sağda `randevion.com.tr` ya da `@randevion`.
+- Reels ortak yardımcıları: `templates/reel-core.js` (scene, inn, pop, count). Örnek Reels'lar: `content/2026-12-10/reel1..4.html`, `content/2026-12-11/reel5.html`.
 - Reels: 1080×1920 MP4, 30 fps, 14–20 sn, `window.render(t)` ile deterministik animasyon, sahneler arası örtüşen geçiş. Sessiz ses kanalı eklenir (kullanıcı müziği uygulamadan ekleyebilir). Son sahne logo + DM çağrısı.
 - Her gün yeni HTML yaz; örneklerin yapısını ve sınıflarını kopyala, içeriği değiştir. Aynı başlık/kurgu tekrar etmesin.
 
-## Günlük şablon
-| Saat (İstanbul) | Tür | Rol |
+## Günlük şablon (11 Aralık 2026'dan itibaren: günde 4 Reels + 1 story)
+Amaç: Reels'larla hedef kitleye (randevulu çalışan işletme sahipleri) ulaşıp DM'den müşteri kazanmak.
+
+| Saat (İstanbul) | Tür | Not |
 |---|---|---|
-| 08:00 | Story 1 | İşletme ipucu (boş saat, hatırlatma, iptal, müşteri deneyimi…) |
-| 12:00 | Story 2 | Özellik tanıtımı — 7 özellik sırayla: randevu linki, konumlu onay maili, mail+WhatsApp hatırlatma, akıllı takvim, personel ve şube, müşteri kartı ve raporlar, uygulama indirmeden randevu |
-| 18:00 | Story 3 | Sektöre özel — 9 sektör sırayla: kuaför, berber, güzellik salonu, diş kliniği, diyetisyen, psikolog, pilates/yoga, spa, veteriner |
-| 19:00 | Reels | Haftanın gününe göre format (aşağıda) |
-| 22:00 | Story 4 | DM çağrısı ya da soru story'si (dönüşümlü) |
+| 08:00 | Reels 1 | Sabah işe başlarken: klinik / danışmanlık sektörleri (diş, diyetisyen, psikolog, veteriner) ya da genel |
+| 12:00 | Reels 2 | Öğle arası: hesap / ipucu / liste türü kısa ve öğretici |
+| 18:00 | Story | Takipçiye: soru story'si ya da DM çağrısı (dönüşümlü); bazen günün bir Reels'ına yönlendirme |
+| 19:00 | Reels 3 | Akşam: güzellik / kuaför / berber / spa / stüdyo |
+| 21:30 | Reels 4 | Gün bitmişken: önce-sonra, duygusal "gün bitmiyor" kurgusu ya da sektöre seslenen liste |
 
-Reels formatları: Pzt Problem→Çözüm · Salı Müşterinin gözünden (linkten onay mailine akış, uygulama gibi gösterme) · Çar Sektöre özel (o haftanın sektörü) · Per Özellik yakın plan · Cum Önce/Sonra (RandeviON'suz ve RandeviON'lu bir gün) · Cmt SSS ("Müşterim uygulama indirmek zorunda mı?" vb.) · Paz Marka/çağrı (Takviminiz kendini doldursun + DM).
+Reels format havuzu (aynı gün aynı format iki kez olmasın): Problem→Çözüm · Müşterinin gözünden (linkten onay mailine) · Önce/Sonra · Maliyet hesabı (örnek hesap) · Sektöre seslenen liste ("Berberler: bu 3 şeyi yaşıyorsunuz") · Özellik yakın plan · SSS ("Müşterim uygulama indirmek zorunda mı?") · Mit/gerçek · "X saniyede kurulum/randevu" sayacı · Marka/slogan.
+Sektör rotasyonu: kuaför, berber, güzellik salonu, diş kliniği, diyetisyen, psikolog, pilates/yoga, spa, veteriner. Bir günde en az 3 farklı sektöre seslen; bir sektöre ait Reels'larda o sektörün dili ve örnekleri olsun (fade, dolgu, seans, kontrol muayenesi…).
 
-Reels açıklaması: 2–3 kısa cümle + DM çağrısı + 4–6 Türkçe hashtag (#randevusistemi #onlinerandevu #randevion + sektör etiketi).
-
-Rotasyon için `content/*/plan.json` dosyalarındaki geçmiş konulara bak; son 30 günde kullanılan başlık ve kurguları tekrar etme.
+## Hedef kitleye ulaşma ve kaybetmeme kuralları
+- İlk 1 saniyede kime seslendiğini söyle: üstte sektör etiketi (chip) + büyük kanca cümlesi ("Berberler 👇", "Diş klinikleri bunu bilmeli"). Sessiz izlenir: tüm anlam ekrandaki yazıda.
+- 14–18 sn; her sahnede tek fikir; yazılar büyük; son sahne logo + "DM'den yazın 💬" + "Bilgi ve iletişim için DM üzerinden mesaj atabilirsiniz."
+- Açıklamanın ilk satırı aranabilir anahtar kelime içersin (sektör + sorun: "Berberler için online randevu", "diş kliniği randevu sistemi"); sonra 1–2 cümle; sonra DM cümlesi; sonra yoruma davet eden kısa soru ("Hangisi tanıdık? 👇"); 4–6 hashtag (sektör etiketi + #randevusistemi #onlinerandevu #randevion).
+- Kapak: `thumb_offset` kanca cümlesinin tam okunduğu ana denk gelsin (genelde 1500–2500 ms).
+- Ölçüm sonrası: ilk 3 sn kaydırma oranı yüksekse kancayı güçlendir; ortalama izlenme düşükse kısalt; hangi sektör/format daha çok erişim ve DM getiriyorsa ona ağırlık ver, ama sektör çeşitliliğini koru. Dersleri data/learnings.md'ye yaz.
 
 ## Klasörler
-- `content/YYYY-MM-DD/` — o günün dosyaları: `s1.html…s4.html`, `reel.html`, `s1.jpg…s4.jpg`, `reel.mp4`, `plan.json`.
+- `content/YYYY-MM-DD/` — o günün dosyaları: `reelN.html`/`reelN.mp4` (4 adet), `s1.html`/`s1.jpg`, `plan.json`. Her öğede `audience` (hedef sektör) alanı olsun.
 - `plan.json` şeması: `{"date","status":"pending|approved|rejected","items":[{"slot":"08:00","kind":"story","file":"s1.jpg","topic":"...","media_id":null,"posted_at":null}, … {"slot":"19:00","kind":"reel","file":"reel.mp4","caption":"...","topic":"...","format":"..."}],"approved_at":null,"notes":""}`
 - `data/insights/YYYY-MM-DD.json` — o günün paylaşımlarının ölçüm verisi.
 - `data/learnings.md` — performanstan çıkan kısa dersler (hangi format/sektör/başlık tipi iyi gitti). Her optimizasyonda güncelle.

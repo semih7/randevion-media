@@ -11,3 +11,7 @@
 - Story sektör: Kuaförler — "Makas elinizdeyken telefon çalmasın".
 - Story çağrı: "Takviminiz kendini doldursun" + DM.
 - Reels Problem→Çözüm: "Bugün telefon kaç kez çaldı?" → makas elde → 3 özellik → DM.
+
+## 10 Aralık 2026
+- Yapı değişti: günde 4 Reels (08:00, 12:00, 19:00, 21:30) + 1 story (18:00). Odak: Reels ile hedef kitleye ulaşıp DM almak.
+- İlk paylaşım: reel1 (Problem→Çözüm, kuaför) 15:43'te, story s1 (DM çağrısı) aynı anda. Media id'ler content/2026-12-10/plan.json'da.
