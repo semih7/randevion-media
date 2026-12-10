@@ -6,12 +6,12 @@ DEPO ERİŞİMİ: Bu sohbette git kullanma (git pull bu oturumda engellenebiliyo
 
 ### RAPOR (her gün 09:05) — bir önceki günün sonuçları
 1. ZİNCİR: list_triggers ile bu sohbete bağlı ileri tarihli "RandeviON Sonuçlar 09:05 rapor" uyandırmalarını say; önümüzdeki 7 günün her biri için yoksa send_later ile ekle (bu sohbete; ad tam bu biçimde; mesaj: "RAPOR — ops/sonuclar.md talimatını uygula.").
-2. Dün (ve raporlanmamış daha eski günler) paylaşılan her öğe için content/*/plan.json'daki media_id'lerle Windsor get_data (connector instagram, hesap 17841446208787430) çek:
+2. Dün paylaşılan her öğe için content/*/plan.json'daki media_id'lerle Windsor get_data (connector instagram, hesap 17841446208787430) çek:
    - Reels: media_reach (erişim), media_views (izlenme), media_like_count, media_comments_count, media_saved, media_shares, media_reel_avg_watch_time (ms → sn), media_reel_skip_rate (ilk 3 sn kaydırma), media_reel_total_interactions.
    - Story: data/insights/<gün>.json içindeki 07:45 kaydı (get_file_contents ile) (story_reach, story_views, story_taps_forward, story_taps_back, story_exits, story_replies); yoksa "veri 24 saatte silindi" yaz.
    - Hesap: dün ve son 7 gün reach, views, accounts_engaged, total_interactions; followers_count (bugün) ve önceki rapordaki takipçi sayısına göre değişim; follower_count (yeni takipçi, varsa).
    - Trend: son 7 günün Reels'larının güncel erişim/izlenme değerleri.
-3. data/insights/rapor-YYYY-MM-DD.json'a kaydet (takipçi sayısı dahil). data/learnings.md'ye 2–4 madde ekle: hangi format, hedef sektör, kanca ve saat iyi/kötü gitti; Onaylar paketi bunu okuyup optimize eder. Raporlananları plan.json'da "reported": true yap. Hepsini GitHub bağlantısıyla yaz (push_files ile tek commit).
+3. Raporlanacakları tarihle belirle: plan.json'da posted_at tarihi dün olan öğeler (ilk raporda 10 Aralık'tan beri paylaşılanların hepsi). Önceki takipçi sayısını ve önceki rakamları bu sohbetin geçmişinden al. Depoya hiçbir şey yazma.
 4. SendUserMessage ile rapor (Markdown):
    - Başlık: "Sonuçlar — <dünün tarihi>". Windsor get_current_user: is_paid true, plan Trial/Free dışında ya da deneme bitimine ≤3 gün (~9 Ocak 2027) ise EN BAŞTA uyar.
    - Özet: 2–3 cümle (en iyi ve en zayıf içerik, nedeni).
