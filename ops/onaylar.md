@@ -9,7 +9,7 @@ Her uyandırmada önce DEPO: Bu oturumda add_repo/register_repo_root olmayabilir
 ### RAPOR (her gün 09:05) — bir önceki günün sonuçları
 1. Dün paylaşılan öğeleri belirle: content/*/plan.json'da posted_at tarihi dün olanlar (ilk raporda 10 Aralık'tan beri paylaşılanların hepsi). media_id'lerle Windsor get_data (connector instagram, hesap 17841446208787430) çek:
    - Reels: media_reach, media_views, media_like_count, media_comments_count, media_saved, media_shares, media_reel_avg_watch_time (ms → sn), media_reel_skip_rate (ilk 3 sn kaydırma), media_reel_total_interactions.
-   - Story: data/insights/<dün>.json içindeki 07:45 kaydı (story_reach, story_views, story_taps_forward, story_taps_back, story_exits, story_replies); yoksa "veri 24 saatte silindi" yaz.
+   - Story: data/insights/<dün>.json içindeki 07:45 kaydı (story_reach, story_views, story_taps_forward, story_taps_back, story_exits, story_replies); kayıt yoksa ve story 24 saati doldurmadıysa get_data ile canlı çek; yoksa "veri 24 saatte silindi" yaz.
    - Hesap: dün ve son 7 gün reach, views, accounts_engaged, total_interactions; followers_count ve önceki rapora göre değişim.
    - Trend: son 7 günün Reels'larının güncel erişim/izlenme değerleri.
 2. Windsor get_current_user: is_paid true, plan Trial/Free dışında ya da deneme bitimine ≤3 gün (~9 Ocak 2027) ise raporun EN BAŞINDA uyar.
