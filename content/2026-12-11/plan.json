@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-11",
+  "status": "pending",
+  "items": [
+    {
+      "slot": "08:00",
+      "kind": "reel",
+      "file": "reel2.mp4",
+      "format": "Müşterinin gözünden",
+      "audience": "diş kliniği / klinikler",
+      "topic": "Diş kliniği örneğiyle 30 saniyede randevu",
+      "caption": "Müşteriniz sizi aramadan randevuyu böyle alır 👇 Hizmeti seçer, günü ve saati seçer, onay maili yol tarifiyle anında gelir. Uygulama yok, üyelik yok.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\n#randevusistemi #onlinerandevu #dişkliniği #klinik #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "12:00",
+      "kind": "reel",
+      "file": "reel4.mp4",
+      "format": "Maliyet hesabı",
+      "audience": "kuaför, berber, salon",
+      "topic": "Gelmeyen müşteri ayda kaça mal oluyor? (örnek hesap)",
+      "caption": "Gelmeyen müşteri size ayda kaça mal oluyor? Örnek bir kuaför için hesapladık: günde 12 randevu, %8 gelmeme, 400 TL ortalama hizmet → ayda yaklaşık 10.000 TL. Kendi rakamlarınızla deneyin 🧮 Otomatik hatırlatma bu boşlukları kapatmanın en kolay yolu.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\n#randevusistemi #gelmeyenmüşteri #onlinerandevu #kuaför #berber #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "18:00",
+      "kind": "story",
+      "file": "s1.jpg",
+      "topic": "Soru: Günde kaç randevuyu hâlâ telefonla alıyorsunuz? (1–5/6–10/11–20/20+) + DM",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "19:00",
+      "kind": "reel",
+      "file": "reel3.mp4",
+      "format": "Önce/Sonra",
+      "audience": "tüm randevulu işletmeler",
+      "topic": "Aynı gün, aynı işletme, iki farklı son",
+      "caption": "Aynı gün, aynı işletme, iki farklı son. Telefon trafiği, \"yarın kaçtaydı?\" mesajları ve gelmeyen müşteri mi; yoksa kendiliğinden dolan bir takvim mi? Sizin gününüz hangisine benziyor? 👇\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\n#randevusistemi #onlinerandevu #işletme #kuaför #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "21:30",
+      "kind": "reel",
+      "file": "reel5.mp4",
+      "format": "Sektöre seslenen liste",
+      "audience": "berberler",
+      "topic": "Berberler: randevu sisteminiz yoksa bu 3 şeyi her gün yaşıyorsunuz",
+      "caption": "Berberler, bu 3'ünden hangisi tanıdık? 👇 Fade yaparken çalan telefon, gece 11'de \"abi yarın 6'ya yer var mı?\" mesajı, gelmeyen müşteri yüzünden boş kalan koltuk. RandeviON ile müşteriniz linkten saat seçer, hatırlatma kendiliğinden gider.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\n#berber #berberdükkanı #barber #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    }
+  ],
+  "approved_at": null,
+  "notes": "İlk 4 Reels + 1 story günü. reel2-4 10 Aralık'tan devredildi."
+}
