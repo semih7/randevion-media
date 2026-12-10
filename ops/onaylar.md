@@ -2,15 +2,12 @@
 
 Bu talimat "RandeviON Onaylar" sohbetinde, bu sohbete kurulan uyandırmalarla (send_later) çalışır. Kullanıcıyla Türkçe konuş. Paylaşım onayları YALNIZCA bu sohbette istenir ve verilir. Sonuç tabloları bu sohbete yazılmaz ("RandeviON Sonuçlar" sohbetinin işi).
 
-Her uyandırmada önce: depo yoksa add_repo (semih7/randevion-media, push) + `git clone --depth 1 https://github.com/semih7/randevion-media /home/claude/randevion-media` + register_repo_root; varsa `git pull`. CLAUDE.md'yi uygula. Tarih/saat: Europe/Istanbul.
+Her uyandırmada önce DEPO: Bu oturumda add_repo/register_repo_root olmayabilir; depo /home/claude/randevion-media'da zaten klonlu. Güncellemek için sırayla dene: `git -C /home/claude/randevion-media fetch origin main` + `git -C /home/claude/randevion-media rebase origin/main` (ya da `git pull --rebase`). Git ile güncelleyemezsen metin dosyalarını (CLAUDE.md, ops/*.md, data/learnings.md, data/insights/*, content/*/plan.json) GitHub bağlantısının get_file_contents aracıyla oku (owner semih7, repo randevion-media, ref main) ve yerel kopyanın üzerine yaz. Push'tan önce her zaman fetch+rebase yap (Sonuçlar sohbeti data/ altına GitHub bağlantısıyla yazar). Görsel/video push'u git ile yapılır; push olmazsa paylaşım yapılamaz: bunu kullanıcıya hemen ve açıkça söyle. CLAUDE.md'yi uygula. Tarih/saat: Europe/Istanbul.
 
 ## Uyandırma türleri (mesajın ilk kelimesine bak)
 
-### TEMIZLIK (her gece 03:17)
-list_triggers (include_completed true, sayfalayarak). Şunların HEPSİNİ sağlayanları delete_trigger ile sil: tek seferlik (run_once_at dolu, cron boş), adı "RandeviON" ile başlıyor, run_once_at'ten 24 saatten fazla geçmiş, last_run SUCCEEDED. Tekrarlayan görevlere, başarısız/çalışmamış olanlara, "Windsor deneme süresi bitiş uyarısı"na ve sohbetleri başlatan "RandeviON Onaylar" ile "RandeviON Sonuçlar" adlı görevlere ASLA dokunma. Kullanıcıya mesaj yazma.
-
 ### PAKET (her gün 09:30) — ertesi günün içeriği
-1. ZİNCİR: list_triggers ile bu sohbete bağlı ileri tarihli "RandeviON Onaylar 09:30 paket" ve "RandeviON Onaylar 03:17 temizlik" uyandırmalarını say; önümüzdeki 7 günün her biri için yoksa send_later ile ekle (bu sohbete; adlar tam bu biçimde; mesajlar: "PAKET — ops/onaylar.md talimatını uygula." / "TEMIZLIK — ops/onaylar.md talimatını uygula.").
+1. ZİNCİR: list_triggers ile bu sohbete bağlı ileri tarihli "RandeviON Onaylar 09:30 paket" uyandırmalarını say; önümüzdeki 7 günün her biri için yoksa send_later ile ekle (bu sohbete; ad tam bu biçimde; mesaj: "PAKET — ops/onaylar.md talimatını uygula."). Temizlik görevi YOK (kullanıcı iptal etti); hiçbir zamanlanmış görevi silme.
 2. `npm install`. D = yarın. data/learnings.md ve data/insights/ altındaki en son raporu oku; içerikleri buna göre optimize et.
 3. Windsor get_current_user: is_paid true, plan Trial/Free dışında ya da deneme bitimine ≤3 gün (deneme ~10 Aralık 2026 başladı, ~9 Ocak 2027 biter) ise mesajın EN BAŞINDA uyar. Windsor/GitHub araçları yoksa hemen söyle.
 4. CLAUDE.md'ye göre D için 4 Reels (reel1..reel4: 08:00, 12:00, 19:00, 21:30) + 1 story (s1: 18:00) üret; konu/kanca tekrarından kaçın, sektör çeşitliliği. content/D/ altına HTML yaz, tools/render.py ile render et, her görseli ve her Reels'tan 4 kareyi aç ve kontrol et. Açıklamalar (aranabilir ilk satır, DM cümlesi, yoruma davet, 4–6 hashtag). content/D/plan.json (status "pending"; slot, kind, file, audience, format, topic, caption). Commit + push.
