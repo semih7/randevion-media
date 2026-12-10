@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "status": "pending",
+  "status": "approved",
   "items": [
     {
       "slot": "08:00",
@@ -55,6 +55,6 @@
       "posted_at": null
     }
   ],
-  "approved_at": null,
+  "approved_at": "2026-12-10T16:08+03:00",
   "notes": "İlk 4 Reels + 1 story günü. reel2-4 10 Aralık'tan devredildi."
 }
