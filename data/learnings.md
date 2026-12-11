@@ -15,3 +15,8 @@
 ## 10 Aralık 2026
 - Yapı değişti: günde 4 Reels (08:00, 12:00, 19:00, 21:30) + 1 story (18:00). Odak: Reels ile hedef kitleye ulaşıp DM almak.
 - İlk paylaşım: reel1 (Problem→Çözüm, kuaför) 15:43'te, story s1 (DM çağrısı) aynı anda. Media id'ler content/2026-12-10/plan.json'da.
+
+## 11 Aralık 2026 (10 Aralık verisiyle)
+- reel1 (kuaför, Problem→Çözüm): 127 erişim, 172 izlenme, ort. izlenme 4,1 sn, ilk 3 sn kaydırma %84. Reels takip etmeyenlere ulaşıyor; sorun açılış. → Kanca 0. saniyede tam ekran olsun (fade-in yok), ilk karede sektör + soru.
+- Süreyi 15–16 sn'ye çek, sahne başına ≤4 sn; uzun giriş animasyonu yok.
+- Story (DM çağrısı): 18 erişim, 25 görüntülenme, 9 ileri geçme, 7 çıkış, 0 yanıt. → Dönüşümlü dene: soru story'si / sektör yazdıran DM çağrısı.

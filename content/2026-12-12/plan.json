@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-12",
+  "status": "pending",
+  "items": [
+    {
+      "slot": "08:00",
+      "kind": "reel",
+      "file": "reel1.mp4",
+      "audience": "diyetisyen, psikolog",
+      "format": "SSS",
+      "topic": "“Danışanım uygulama indirmek zorunda mı?” → Hayır, sadece link → 3 adım → hatırlatma",
+      "caption": "Diyetisyen ve psikologlar için online randevu sistemi 🗓️\nDanışanınız uygulama indirmez, hesap açmaz: size özel linke dokunur, seansını ve saatini seçer. Onay maili anında gelir, seanstan önce mail + WhatsApp hatırlatma otomatik gider.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nDanışanlarınız randevu alırken en çok neyi soruyor? 👇\n\n#diyetisyen #psikolog #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "12:00",
+      "kind": "reel",
+      "file": "reel2.mp4",
+      "audience": "pilates / yoga stüdyosu",
+      "format": "Mit/gerçek",
+      "topic": "Online randevu hakkında 3 yanlış bilinen (uygulama, kurulum, telefonla gelenler)",
+      "caption": "Pilates ve yoga stüdyoları için online randevu: 3 yanlış bilinen 🧘\nÜyeleriniz uygulama indirmeden linkten dersini seçer; telefonla gelen randevuları da panelden ekler, hepsini tek takvimde görürsünüz.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nHangisini siz de duymuştunuz? 👇\n\n#pilates #yoga #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "18:00",
+      "kind": "story",
+      "file": "s1.jpg",
+      "audience": "tüm randevulu işletmeler (takipçiler)",
+      "format": "DM çağrısı",
+      "topic": "İşletmenize özel randevu linki nasıl görünür? + DM",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "19:00",
+      "kind": "reel",
+      "file": "reel3.mp4",
+      "audience": "güzellik salonu, spa",
+      "format": "Özellik yakın plan",
+      "topic": "Akıllı takvim: her hizmet kendi süresiyle (manikür 45, kalıcı oje 60, mola, cilt bakımı 90) → çakışma yok, boş saatler",
+      "caption": "Güzellik salonu ve spa için randevu sistemi: her hizmet kendi süresiyle ✨\nManikür 45 dk, kalıcı oje 60 dk, cilt bakımı 90 dk… Takvim süreleri ve molaları bilir; çakışma olmaz, müşteri yalnızca boş saatleri görür.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSizde en uzun süren hizmet hangisi? 👇\n\n#güzelliksalonu #spa #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "21:30",
+      "kind": "reel",
+      "file": "reel4.mp4",
+      "audience": "veteriner kliniği",
+      "format": "Duygusal “gün bitmiyor”",
+      "topic": "Klinik kapandı, telefon kapanmadı: gece gelen aşı/kontrol/kısırlaştırma mesajları → link hepsini cevaplar",
+      "caption": "Veteriner kliniği için online randevu sistemi 🐾\nKlinik kapandıktan sonra gelen “aşıya yer var mı?” mesajlarını link cevaplasın: hasta sahibi aşı, kontrol ya da muayeneyi seçer, boş saatleri görür, randevudan önce hatırlatma alır.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSize en geç kaçta randevu mesajı geldi? 👇\n\n#veteriner #veterinerklinigi #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    }
+  ],
+  "approved_at": null,
+  "notes": "10 Aralık raporu: ilk 3 sn kaydırma %84 → kanca 0. sn'de tam ekran (giriş animasyonu yok), süreler 15–16 sn."
+}

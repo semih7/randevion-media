@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../templates/base.css">
+<style>
+.sc{position:absolute;left:84px;right:84px;top:250px;bottom:420px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.chip{margin-bottom:44px;font-size:36px}.chip i{font-size:32px}
+.hook{font-size:104px;font-weight:800;line-height:1.04;letter-spacing:-3.5px}
+.hook .d{display:block;font-size:66px;color:var(--muted);letter-spacing:-1.5px;margin-bottom:26px}
+.ttl{font-size:70px;font-weight:800;line-height:1.06;letter-spacing:-2px;margin-bottom:40px}
+.cal{background:#fff;border-radius:44px;padding:36px;box-shadow:0 24px 70px rgba(60,50,160,.14);position:relative}
+.row{display:flex;align-items:stretch;gap:24px;margin-bottom:16px}
+.row .h{flex:none;width:130px;font-size:36px;font-weight:700;color:var(--muted);padding-top:22px}
+.blk{flex:1;border-radius:28px;padding:20px 30px;color:#fff;display:flex;flex-direction:column;justify-content:center}
+.blk b{font-size:44px;font-weight:800;letter-spacing:-1px}.blk span{font-size:30px;opacity:.9}
+.c1{background:#C04BF2}.c2{background:#7B5CF5}.c3{background:#E6E5F5;color:var(--navy)}.c4{background:#2563FF}
+.slots{display:flex;gap:20px;flex-wrap:wrap;margin-top:40px}
+.sl{background:#fff;border-radius:999px;padding:26px 44px;font-size:50px;font-weight:800;box-shadow:0 18px 50px rgba(60,50,160,.12)}
+.busy{display:flex;align-items:center;gap:26px;background:#FDE2E4;color:#C0264B;border-radius:36px;padding:34px 40px;font-size:46px;font-weight:800}
+.lab{font-size:44px;font-weight:600;color:var(--muted);margin-top:40px;line-height:1.3}
+#s4{align-items:center;text-align:center}
+.mk{width:240px;height:240px}
+.end{font-size:108px;font-weight:800;line-height:1.12;letter-spacing:-3px;margin-top:44px}
+.cta{margin-top:60px;height:130px;padding:0 70px;font-size:48px}
+.u{margin-top:36px;font-size:42px;font-weight:600;color:var(--muted);line-height:1.3}
+</style></head><body><div class="blob b1"></div><div class="blob b2"></div>
+
+<div class="sc" id="s1">
+ <span class="chip"><i>Güzellik salonu &amp; spa</i>takviminiz bunu biliyor mu?</span>
+ <div class="hook"><span class="d">Kalıcı oje 60 dk.<br>Cilt bakımı 90 dk.</span>Takviminiz <span class="g">bunu bilmeli.</span></div>
+</div>
+
+<div class="sc" id="s2">
+ <div class="ttl" id="t2">Her hizmet <span class="g">kendi süresiyle</span> yerleşir.</div>
+ <div class="cal">
+  <div class="row" id="r1"><div class="h">10:00</div><div class="blk c1" style="height:150px"><b>Manikür</b><span>45 dk</span></div></div>
+  <div class="row" id="r2"><div class="h">10:45</div><div class="blk c2" style="height:190px"><b>Kalıcı oje</b><span>60 dk</span></div></div>
+  <div class="row" id="r3"><div class="h">11:45</div><div class="blk c3" style="height:116px"><b>Mola</b><span>15 dk</span></div></div>
+  <div class="row" id="r4"><div class="h">12:00</div><div class="blk c4" style="height:240px"><b>Cilt bakımı</b><span>90 dk</span></div></div>
+ </div>
+</div>
+
+<div class="sc" id="s3">
+ <div class="busy" id="b3">✕ 11:00 · Bu saat dolu</div>
+ <div class="lab" id="l3">Çakışma olmaz. Müşteri yalnızca<br><b style="color:var(--navy)">boş saatleri</b> görür:</div>
+ <div class="slots" id="o3"><span class="sl">13:30</span><span class="sl">14:15</span><span class="sl">15:30</span></div>
+</div>
+
+<div class="sc" id="s4">
+ <img class="mk" id="m4" src="../../brand/logo-mark.png">
+ <div class="end" id="e4">Takviminiz<br><span class="g">kendini doldursun.</span></div>
+ <div class="btn cta" id="c4">DM'den yazın 💬</div>
+ <div class="u" id="u4">Bilgi ve iletişim için<br>DM üzerinden mesaj atabilirsiniz.</div>
+</div>
+
+<script src="../../templates/reel-core.js"></script>
+<script>
+window.render=function(t){
+ scene('s1',t,-1,2.8);scene('s2',t,2.45,7.4);scene('s3',t,7.05,11.2);scene('s4',t,10.85,15);
+ inn('t2',t,2.6);inn('r1',t,3.2,50);inn('r2',t,3.9,50);inn('r3',t,4.6,50);inn('r4',t,5.3,50);
+ pop('b3',t,7.2);inn('l3',t,8.0,40);inn('o3',t,8.8,50);
+ pop('m4',t,11.0);inn('e4',t,11.3);inn('c4',t,11.9);inn('u4',t,12.3,30);
+};
+render(0);
+</script>
+</body></html>

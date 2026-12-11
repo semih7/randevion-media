@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../templates/base.css">
+<style>
+.sc{position:absolute;left:84px;right:84px;top:250px;bottom:420px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.chip{margin-bottom:44px;font-size:36px}.chip i{font-size:32px}
+.hook{font-size:120px;font-weight:800;line-height:1.08;letter-spacing:-4px}
+.num{font-size:44px;font-weight:700;color:var(--muted);margin-bottom:30px}
+.tag{display:inline-block;align-self:flex-start;font-size:40px;font-weight:800;letter-spacing:2px;border-radius:999px;padding:12px 30px;margin-bottom:24px}
+.mit{background:#FDE2E4;color:#C0264B}
+.ger{background:#D1FAE5;color:#047857}
+.m{font-size:80px;font-weight:800;line-height:1.06;letter-spacing:-2px;position:relative;align-self:flex-start;color:#8A8DAA}
+.m s{text-decoration:none;background:linear-gradient(#C0264B,#C0264B) no-repeat left center/var(--w,0%) 8px}
+.gv{margin-top:70px;background:#fff;border-radius:44px;padding:48px;box-shadow:0 24px 70px rgba(60,50,160,.14)}
+.gv b{display:block;font-size:72px;font-weight:800;line-height:1.06;letter-spacing:-2px}
+#s5{align-items:center;text-align:center}
+.mk{width:240px;height:240px}
+.end{font-size:104px;font-weight:800;line-height:1.12;letter-spacing:-3px;margin-top:44px}
+.cta{margin-top:60px;height:130px;padding:0 70px;font-size:48px}
+.u{margin-top:36px;font-size:42px;font-weight:600;color:var(--muted);line-height:1.3}
+</style></head><body><div class="blob b1"></div><div class="blob b2"></div>
+
+<div class="sc" id="s1">
+ <span class="chip"><i>Pilates &amp; yoga stüdyoları</i>3 yanlış bilinen</span>
+ <div class="hook">Online randevu<br>hakkında<br><span class="g">3 yanlış bilinen.</span></div>
+</div>
+
+<div class="sc" id="s2">
+ <div class="num">1 / 3</div><span class="tag mit">MİT</span>
+ <div class="m"><s id="x1">“Üyelerim uygulama<br>indirmek zorunda.”</s></div>
+ <div class="gv" id="g1"><span class="tag ger">GERÇEK</span><b>Linke dokunur,<br><span class="g">30 saniyede</span> dersi seçer.</b></div>
+</div>
+
+<div class="sc" id="s3">
+ <div class="num">2 / 3</div><span class="tag mit">MİT</span>
+ <div class="m"><s id="x2">“Kurmak teknik<br>bilgi ister.”</s></div>
+ <div class="gv" id="g2"><span class="tag ger">GERÇEK</span><b>Dersleri ve saatleri girersiniz,<br><span class="g">link hazır.</span></b></div>
+</div>
+
+<div class="sc" id="s4">
+ <div class="num">3 / 3</div><span class="tag mit">MİT</span>
+ <div class="m"><s id="x3">“Telefonla gelenler<br>yine deftere yazılır.”</s></div>
+ <div class="gv" id="g3"><span class="tag ger">GERÇEK</span><b>Panelden elle eklenir,<br><span class="g">hepsi tek takvimde.</span></b></div>
+</div>
+
+<div class="sc" id="s5">
+ <img class="mk" id="m5" src="../../brand/logo-mark.png">
+ <div class="end" id="e5">Siz derse odaklanın,<br><span class="g">takvim kendini doldursun.</span></div>
+ <div class="btn cta" id="c5">DM'den yazın 💬</div>
+ <div class="u" id="u5">Bilgi ve iletişim için<br>DM üzerinden mesaj atabilirsiniz.</div>
+</div>
+
+<script src="../../templates/reel-core.js"></script>
+<script>
+function strike(id,t,t0){$(id).style.setProperty('--w',(eo((t-t0)/0.5)*100)+'%');}
+window.render=function(t){
+ scene('s1',t,-1,2.7);scene('s2',t,2.35,6.0);scene('s3',t,5.65,9.3);scene('s4',t,8.95,12.6);scene('s5',t,12.25,16);
+ strike('x1',t,3.0);inn('g1',t,3.6,70);
+ strike('x2',t,6.3);inn('g2',t,6.9,70);
+ strike('x3',t,9.6);inn('g3',t,10.2,70);
+ pop('m5',t,12.4);inn('e5',t,12.7);inn('c5',t,13.3);inn('u5',t,13.7,30);
+};
+render(0);
+</script>
+</body></html>
