@@ -40,7 +40,7 @@
 <div class="sc" id="s3">
  <div class="busy" id="b3">✕ 11:00 · Bu saat dolu</div>
  <div class="lab" id="l3">Çakışma olmaz. Müşteri yalnızca<br><b style="color:var(--navy)">boş saatleri</b> görür:</div>
- <div class="slots" id="o3"><span class="sl">13:30</span><span class="sl">14:15</span><span class="sl">15:30</span></div>
+ <div class="slots"><span class="sl" id="o1">13:30</span><span class="sl" id="o2">14:15</span><span class="sl" id="o3">15:30</span></div>
 </div>
 
 <div class="sc" id="s4">
@@ -53,10 +53,11 @@
 <script src="../../templates/reel-core.js"></script>
 <script>
 window.render=function(t){
- scene('s1',t,-1,2.8);scene('s2',t,2.45,7.4);scene('s3',t,7.05,11.2);scene('s4',t,10.85,15);
- inn('t2',t,2.6);inn('r1',t,3.2,50);inn('r2',t,3.9,50);inn('r3',t,4.6,50);inn('r4',t,5.3,50);
- pop('b3',t,7.2);inn('l3',t,8.0,40);inn('o3',t,8.8,50);
- pop('m4',t,11.0);inn('e4',t,11.3);inn('c4',t,11.9);inn('u4',t,12.3,30);
+ const B=0.625;
+ scene('s1',t,-1,2.5+0.18);scene('s2',t,2.5-0.18,7.5+0.18);scene('s3',t,7.5-0.18,11.25+0.18);scene('s4',t,11.25-0.18,15.2);
+ inn('t2',t,2.5-0.05);inn('r1',t,3.125-0.05,50);inn('r2',t,3.75-0.05,50);inn('r3',t,4.375-0.05,50);inn('r4',t,5.0-0.05,50);
+ pop('b3',t,7.5-0.03);inn('l3',t,8.125-0.05,40);pop('o1',t,8.75-0.03);pop('o2',t,9.375-0.03);pop('o3',t,10.0-0.03);
+ pop('m4',t,11.25-0.03);inn('e4',t,11.875-0.05);inn('c4',t,12.5-0.05);inn('u4',t,13.125-0.05,30);
 };
 render(0);
 </script>
