@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "report": {
+    "generated_at": "2026-12-11T09:06+03:00",
+    "source": "Windsor.ai cache (Trial plan, no on-demand refresh)",
+    "reels": [
+      {"slot": "15:45", "file": "reel1.mp4", "media_id": "18139278304577989", "media_reach": 127, "media_views": 172, "media_like_count": 5, "media_comments_count": 0, "media_saved": 0, "media_shares": 0, "media_reel_avg_watch_time_ms": 4094, "media_reel_skip_rate": 0.837, "media_reel_total_interactions": 5}
+    ],
+    "stories": [
+      {"slot": "15:45", "file": "s1.jpg", "story_id": "17961083754297235", "story_reach": 18, "story_views": 25, "story_taps_forward": 9, "story_taps_back": null, "story_exits": 7, "story_replies": 0}
+    ],
+    "account": {"2026-12-10": {"reach": 131, "views": 206, "accounts_engaged": 6, "total_interactions": 7}, "prev_6d_reach_total": 1, "followers_count_on_2026-12-11": 26}
+  }
+}
