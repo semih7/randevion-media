@@ -24,7 +24,7 @@ RandeviON: Türkiye'de randevuyla çalışan işletmeler için web tabanlı onli
 - Örnekler (kullanıcı onayladı, stil referansı): `templates/examples/s1..s4.html` + `.jpg`, `templates/examples/reel.html`.
 - Story: 1080×1920 JPEG. Metin üst 230 px ve alt 300 px dışında. Altta logo + wordmark ("Randevi" + gradyan "ON") ve sağda `randevion.com.tr` ya da `@randevion`.
 - Reels ortak yardımcıları: `templates/reel-core.js` (scene, inn, pop, count). Örnek Reels'lar: `content/2026-12-10/reel1..4.html`, `content/2026-12-11/reel5.html`.
-- Reels: 1080×1920 MP4, 30 fps, 14–20 sn, `window.render(t)` ile deterministik animasyon, sahneler arası örtüşen geçiş. Reels sessiz olmaz: özgün müzik (tools/music.py) ya da Türkçe seslendirme (tools/voice.py) eklenir (kullanıcı 11 Aralık'ta istedi). Son sahne logo + DM çağrısı.
+- Reels: 1080×1920 MP4, 30 fps, 14–20 sn, `window.render(t)` ile deterministik animasyon, sahneler arası örtüşen geçiş. Reels sessiz olmaz: videoya kilitli özgün müzik eklenir (tools/score.py; kullanıcı 11 Aralık'ta müziği seçti). Son sahne logo + DM çağrısı.
 - Her gün yeni HTML yaz; örneklerin yapısını ve sınıflarını kopyala, içeriği değiştir. Aynı başlık/kurgu tekrar etmesin.
 
 ## Günlük şablon (11 Aralık 2026'dan itibaren: günde 4 Reels + 1 story)

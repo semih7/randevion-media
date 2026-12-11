@@ -12,7 +12,7 @@
       "caption": "Diyetisyen ve psikologlar için online randevu sistemi 🗓️\nDanışanınız uygulama indirmez, hesap açmaz: size özel linke dokunur, seansını ve saatini seçer. Onay maili anında gelir, seanstan önce mail + WhatsApp hatırlatma otomatik gider.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nDanışanlarınız randevu alırken en çok neyi soruyor? 👇\n\n#diyetisyen #psikolog #randevusistemi #onlinerandevu #randevion",
       "media_id": null,
       "posted_at": null,
-      "audio": "Türkçe seslendirme"
+      "audio": "videoya kilitli müzik"
     },
     {
       "slot": "12:00",
@@ -23,7 +23,8 @@
       "topic": "Online randevu hakkında 3 yanlış bilinen (uygulama, kurulum, telefonla gelenler)",
       "caption": "Pilates ve yoga stüdyoları için online randevu: 3 yanlış bilinen 🧘\nÜyeleriniz uygulama indirmeden linkten dersini seçer; telefonla gelen randevuları da panelden ekler, hepsini tek takvimde görürsünüz.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nHangisini siz de duymuştunuz? 👇\n\n#pilates #yoga #randevusistemi #onlinerandevu #randevion",
       "media_id": null,
-      "posted_at": null
+      "posted_at": null,
+      "audio": "videoya kilitli müzik"
     },
     {
       "slot": "18:00",
@@ -45,7 +46,7 @@
       "caption": "Güzellik salonu ve spa için randevu sistemi: her hizmet kendi süresiyle ✨\nManikür 45 dk, kalıcı oje 60 dk, cilt bakımı 90 dk… Takvim süreleri ve molaları bilir; çakışma olmaz, müşteri yalnızca boş saatleri görür.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSizde en uzun süren hizmet hangisi? 👇\n\n#güzelliksalonu #spa #randevusistemi #onlinerandevu #randevion",
       "media_id": null,
       "posted_at": null,
-      "audio": "özgün müzik"
+      "audio": "videoya kilitli müzik"
     },
     {
       "slot": "21:30",
@@ -56,9 +57,10 @@
       "topic": "Klinik kapandı, telefon kapanmadı: gece gelen aşı/kontrol/kısırlaştırma mesajları → link hepsini cevaplar",
       "caption": "Veteriner kliniği için online randevu sistemi 🐾\nKlinik kapandıktan sonra gelen “aşıya yer var mı?” mesajlarını link cevaplasın: hasta sahibi aşı, kontrol ya da muayeneyi seçer, boş saatleri görür, randevudan önce hatırlatma alır.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSize en geç kaçta randevu mesajı geldi? 👇\n\n#veteriner #veterinerklinigi #randevusistemi #onlinerandevu #randevion",
       "media_id": null,
-      "posted_at": null
+      "posted_at": null,
+      "audio": "videoya kilitli müzik"
     }
   ],
   "approved_at": null,
-  "notes": "10 Aralık raporu: ilk 3 sn kaydırma %84 → kanca 0. sn'de tam ekran (giriş animasyonu yok), süreler 15–16 sn. 11 Aralık: kullanıcı ses istedi; reel1'e Türkçe seslendirme (17,5 sn), reel3'e özgün müzik eklendi; kullanıcı seçecek. Onay henüz yok."
+  "notes": "10 Aralık raporu: ilk 3 sn kaydırma %84 → kanca 0. sn'de tam ekran (giriş animasyonu yok), süreler 15–16 sn. 11 Aralık: kullanıcı ses istedi; reel1'e Türkçe seslendirme (17,5 sn), reel3'e özgün müzik eklendi; kullanıcı seçecek. Onay henüz yok. 11 Aralık 10:15: kullanıcının isteğiyle paylaşılmamış Reels'lara videoya kilitli müzik eklendi."
 }
