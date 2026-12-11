@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "pending",
+  "status": "approved",
   "items": [
     {
       "slot": "08:00",
@@ -61,6 +61,6 @@
       "audio": "videoya kilitli müzik"
     }
   ],
-  "approved_at": null,
-  "notes": "10 Aralık raporu: ilk 3 sn kaydırma %84 → kanca 0. sn'de tam ekran (giriş animasyonu yok), süreler 15–16 sn. 11 Aralık: kullanıcı ses istedi; reel1'e Türkçe seslendirme (17,5 sn), reel3'e özgün müzik eklendi; kullanıcı seçecek. Onay henüz yok. 11 Aralık 10:15: kullanıcının isteğiyle paylaşılmamış Reels'lara videoya kilitli müzik eklendi."
+  "approved_at": "2026-12-11T10:25+03:00",
+  "notes": "10 Aralık raporu: ilk 3 sn kaydırma %84 → kanca 0. sn'de tam ekran (giriş animasyonu yok), süreler 15–16 sn. 11 Aralık: kullanıcı ses istedi; reel1'e Türkçe seslendirme (17,5 sn), reel3'e özgün müzik eklendi; kullanıcı seçecek. Onay henüz yok. 11 Aralık 10:15: kullanıcının isteğiyle paylaşılmamış Reels'lara videoya kilitli müzik eklendi. Kullanıcı 11 Aralık 10:25'te müzikli haliyle onayladı."
 }
