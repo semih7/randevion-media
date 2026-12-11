@@ -11,7 +11,8 @@
       "topic": "“Danışanım uygulama indirmek zorunda mı?” → Hayır, sadece link → 3 adım → hatırlatma",
       "caption": "Diyetisyen ve psikologlar için online randevu sistemi 🗓️\nDanışanınız uygulama indirmez, hesap açmaz: size özel linke dokunur, seansını ve saatini seçer. Onay maili anında gelir, seanstan önce mail + WhatsApp hatırlatma otomatik gider.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nDanışanlarınız randevu alırken en çok neyi soruyor? 👇\n\n#diyetisyen #psikolog #randevusistemi #onlinerandevu #randevion",
       "media_id": null,
-      "posted_at": null
+      "posted_at": null,
+      "audio": "Türkçe seslendirme"
     },
     {
       "slot": "12:00",
@@ -43,7 +44,8 @@
       "topic": "Akıllı takvim: her hizmet kendi süresiyle (manikür 45, kalıcı oje 60, mola, cilt bakımı 90) → çakışma yok, boş saatler",
       "caption": "Güzellik salonu ve spa için randevu sistemi: her hizmet kendi süresiyle ✨\nManikür 45 dk, kalıcı oje 60 dk, cilt bakımı 90 dk… Takvim süreleri ve molaları bilir; çakışma olmaz, müşteri yalnızca boş saatleri görür.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSizde en uzun süren hizmet hangisi? 👇\n\n#güzelliksalonu #spa #randevusistemi #onlinerandevu #randevion",
       "media_id": null,
-      "posted_at": null
+      "posted_at": null,
+      "audio": "özgün müzik"
     },
     {
       "slot": "21:30",
@@ -58,5 +60,5 @@
     }
   ],
   "approved_at": null,
-  "notes": "10 Aralık raporu: ilk 3 sn kaydırma %84 → kanca 0. sn'de tam ekran (giriş animasyonu yok), süreler 15–16 sn."
+  "notes": "10 Aralık raporu: ilk 3 sn kaydırma %84 → kanca 0. sn'de tam ekran (giriş animasyonu yok), süreler 15–16 sn. 11 Aralık: kullanıcı ses istedi; reel1'e Türkçe seslendirme (17,5 sn), reel3'e özgün müzik eklendi; kullanıcı seçecek. Onay henüz yok."
 }
