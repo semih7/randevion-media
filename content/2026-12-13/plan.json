@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-13",
+  "status": "pending",
+  "items": [
+    {
+      "slot": "08:00",
+      "kind": "reel",
+      "file": "reel1.mp4",
+      "audience": "diş kliniği",
+      "format": "Sektöre seslenen liste",
+      "topic": "Diş klinikleri: bu 3 şey tanıdıksa (dolgu sırasında meşgul hat, kontrolü unutan hasta, mesai sonrası talep) → tek link",
+      "audio": "videoya kilitli müzik",
+      "caption": "Diş kliniği randevu sistemi: bu 3 şey size tanıdık mı? 🦷\nDolgu yaparken meşgul olan hat, kontrol muayenesini unutan hasta, mesai sonrası gelen “yarın yer var mı?” mesajı. Hasta linkten tedaviyi ve saati seçer, kontrolden önce hatırlatma kendiliğinden gider.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nKliniğinizde en çok hangisi yaşanıyor? 👇\n\n#dişkliniği #diştabibi #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "12:00",
+      "kind": "reel",
+      "file": "reel2.mp4",
+      "audience": "kuaför",
+      "format": "“X saniyede randevu” sayacı",
+      "topic": "30 saniyelik sayaç: linke dokunur → Fön 30 dk → Cumartesi 11:00 → adını yazar → onay maili",
+      "audio": "videoya kilitli müzik",
+      "caption": "Kuaförler için online randevu: 30 saniyede bitiyor ⏱️\nMüşteriniz linke dokunur, hizmeti ve saati seçer, adını yazar; onay maili anında gelir. Uygulama yok, telefon yok.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSizde bir randevu telefonda kaç dakika sürüyor? 👇\n\n#kuaför #kuaförsalonu #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "18:00",
+      "kind": "story",
+      "file": "s1.jpg",
+      "audience": "takipçiler (tüm sektörler)",
+      "format": "Soru story'si",
+      "topic": "Hangi sektördesiniz? (9 sektör) + DM",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "19:00",
+      "kind": "reel",
+      "file": "reel3.mp4",
+      "audience": "spa, masaj salonu",
+      "format": "Problem→Çözüm",
+      "topic": "Masajın ortasında telefon çaldı: açsanız da açmasanız da kayıp → rezervasyonlar sessizce gelsin",
+      "audio": "videoya kilitli müzik",
+      "caption": "Spa ve masaj salonları için online rezervasyon 🌿\nMasajın ortasında çalan telefon ya müşterinin rahatlığını bozar ya da yeni rezervasyonu kaçırır. Müşteri masaj türünü ve saati linkten seçsin; onay ve hatırlatma otomatik gitsin.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSeans sırasında telefona bakıyor musunuz? 👇\n\n#spa #masaj #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "21:30",
+      "kind": "reel",
+      "file": "reel4.mp4",
+      "audience": "berber, kuaför",
+      "format": "Önce/Sonra",
+      "topic": "Pazar 22:00: önce WhatsApp mesajları ve defter, sonra kendiliğinden dolan takvim ve dinlenen işletme sahibi",
+      "audio": "videoya kilitli müzik",
+      "caption": "Berber ve kuaförler için randevu sistemi: pazar akşamı sizin olsun ☕\nÖnce: okunmamış mesajlar, deftere tek tek yazılan randevular. Sonra: haftanın takvimi kendiliğinden dolmuş, hatırlatmalar otomatik.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nPazar akşamları siz de mesaj cevaplıyor musunuz? 👇\n\n#berber #kuaför #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    }
+  ],
+  "approved_at": null,
+  "notes": "11 Aralık verisi: en iyi format sektöre seslenen liste (08:00'de diş kliniğiyle tekrar). Kanca 0. sn'de; story tek soruya indirildi. Tüm Reels'larda videoya kilitli müzik."
+}
