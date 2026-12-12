@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "status": "pending",
+  "status": "approved",
   "items": [
     {
       "slot": "08:00",
@@ -61,6 +61,6 @@
       "posted_at": null
     }
   ],
-  "approved_at": null,
-  "notes": "11 Aralık verisi: en iyi format sektöre seslenen liste (08:00'de diş kliniğiyle tekrar). Kanca 0. sn'de; story tek soruya indirildi. Tüm Reels'larda videoya kilitli müzik."
+  "approved_at": "2026-12-12T11:07+03:00",
+  "notes": "11 Aralık verisi: en iyi format sektöre seslenen liste (08:00'de diş kliniğiyle tekrar). Kanca 0. sn'de; story tek soruya indirildi. Tüm Reels'larda videoya kilitli müzik. Kullanıcı onayladı."
 }
