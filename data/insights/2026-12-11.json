@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-11",
+  "measured_at": "2026-12-12T07:45+03:00",
+  "source": "Windsor.ai (Instagram), OLCUM",
+  "stories": [
+    {
+      "slot": "18:00",
+      "file": "s1.jpg",
+      "story_id": "18103479989196988",
+      "story_timestamp": "2026-12-11T15:01:08+0000",
+      "story_reach": 18,
+      "story_views": 29,
+      "story_taps_forward": 10,
+      "story_taps_back": 1,
+      "story_exits": 12,
+      "story_replies": 0
+    }
+  ],
+  "reels": [
+    {
+      "slot": "08:00",
+      "file": "reel2.mp4",
+      "media_id": "18291818326290865",
+      "audio": "sessiz",
+      "media_reach": 16,
+      "media_views": 42,
+      "media_like_count": 4,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time_ms": 7882,
+      "media_reel_skip_rate": 0.8,
+      "media_reel_total_interactions": 4
+    },
+    {
+      "slot": "12:00",
+      "file": "reel4.mp4",
+      "media_id": "18118839601843018",
+      "audio": "müzik",
+      "media_reach": 14,
+      "media_views": 32,
+      "media_like_count": 4,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time_ms": 6176,
+      "media_reel_skip_rate": 0.824,
+      "media_reel_total_interactions": 4
+    },
+    {
+      "slot": "19:00",
+      "file": "reel3.mp4",
+      "media_id": "18348558106277879",
+      "audio": "müzik",
+      "media_reach": 13,
+      "media_views": 30,
+      "media_like_count": 3,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time_ms": 6679,
+      "media_reel_skip_rate": 0.857,
+      "media_reel_total_interactions": 3
+    },
+    {
+      "slot": "21:30",
+      "file": "reel5.mp4",
+      "media_id": "18031427930870941",
+      "audio": "müzik",
+      "media_reach": 11,
+      "media_views": 19,
+      "media_like_count": 4,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time_ms": 8741,
+      "media_reel_skip_rate": 0.545,
+      "media_reel_total_interactions": 4
+    }
+  ],
+  "update_2026-12-10_reel": {
+    "media_id": "18139278304577989",
+    "media_reach": 130,
+    "media_views": 181,
+    "media_like_count": 6,
+    "media_reel_avg_watch_time_ms": 4160,
+    "media_reel_skip_rate": 0.837
+  }
+}
