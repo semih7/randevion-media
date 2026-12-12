@@ -66,7 +66,7 @@ h3{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:30px 0 10px}
  <p class="lede" id="lede"></p>
  <div class="kpis" id="kpis"></div>
  <div class="grid2">
-  <div class="panel"><h2 id="dotT"></h2><p class="sub">Reels'in her 100 izlenmesi, bir nokta = bir izlenme</p><div class="dots" id="dots"></div><div class="leg"><span class="keep">3 sn'den uzun izledi</span><span>ilk 3 sn'de geçti</span></div></div>
+  <div class="panel"><h2 id="dotT"></h2><p class="sub">Günün Reels'lerinin her 100 izlenmesi (ağırlıklı ortalama), bir nokta = bir izlenme</p><div class="dots" id="dots"></div><div class="leg"><span class="keep">3 sn'den uzun izledi</span><span>ilk 3 sn'de geçti</span></div></div>
   <div class="panel"><h2 id="chT"></h2><p class="sub">Hesap geneli günlük erişim, son 7 gün</p><div class="fig" id="fig"><svg id="sv"></svg></div></div>
  </div>
  <h3>Reels</h3>
@@ -91,6 +91,21 @@ const R=[
   stories:[{slot:"15:45",topic:"“Takviminiz kendini doldursun” + DM çağrısı",reach:18,views:25,fwd:9,exit:7,rep:0}],
   next:[["Kanca 0. saniyede","İlk karede sektör ve soru tam ekran; giriş animasyonu yok."],["15–16 saniye","Sahne başına en fazla 4 saniye, tek fikir."],["Story'de yanıt iste","Soru story'si ya da “sektörünüzü yazın” çağrısı."]],
   note:"Kaynak: Windsor.ai (Instagram). Deneme planında anlık yenileme yok; rakamlar önbellekten gelir ve birkaç saat geride olabilir. Plan: Trial, ücret alınmıyor."}
+ ,{day:"11 Aralık 2026",short:"11 Ara",
+  title:"İzlenme süresi neredeyse ikiye katlandı, ama erişim 4 Reels'a bölündü",
+  lede:"Dört Reels toplam 54 hesaba ulaştı (bir gün önce tek Reels 127). Buna karşılık ortalama izlenme 4,1 saniyeden yaklaşık 7,3 saniyeye çıktı ve etkileşim 9'dan 18'e yükseldi. En iyi tutan, berberlere seslenen liste oldu: izleyenlerin yarısına yakını ilk 3 saniyeden sonra da izlemeye devam etti.",
+  followers:26,followersPrev:26,
+  account:{reach:25,views:148,engaged:6,interactions:18},
+  reach7:[["5 Ara",0],["6 Ara",1],["7 Ara",0],["8 Ara",0],["9 Ara",0],["10 Ara",131],["11 Ara",25]],
+  reels:[
+   {slot:"08:00",aud:"Diş kliniği",topic:"“Müşterinin gözünden” (sessiz)",reach:16,views:42,like:4,com:0,save:0,share:0,watch:7.9,skip:80.0},
+   {slot:"12:00",aud:"Kuaför, berber",topic:"Gelmeyen müşteri maliyet hesabı (müzikli)",reach:14,views:32,like:4,com:0,save:0,share:0,watch:6.2,skip:82.4},
+   {slot:"19:00",aud:"Tüm işletmeler",topic:"Aynı gün, iki farklı son (müzikli)",reach:13,views:30,like:3,com:0,save:0,share:0,watch:6.7,skip:85.7},
+   {slot:"21:30",aud:"Berber",topic:"“Bu 3 şeyi her gün yaşıyorsunuz” (müzikli)",reach:11,views:19,like:4,com:0,save:0,share:0,watch:8.7,skip:54.5}],
+  stories:[{slot:"18:00",topic:"Soru: Günde kaç randevuyu hâlâ telefonla alıyorsunuz?",reach:18,views:29,fwd:10,exit:12,rep:0}],
+  next:[["Sektöre seslenen liste","En düşük kaydırma (%55) ve en uzun izlenme (8,7 sn) berber listesinde; bu formatı başka sektörlerle tekrar deneyeceğiz."],["İlk kare daha da net","Kaydırma hâlâ %80 civarında: ilk karede sektör adı ve soru daha büyük, arka plan daha sade."],["Story'de çıkış arttı","29 görüntülenmede 12 çıkış, 0 yanıt. Story'yi tek soruya indirip “sektörünüzü yazın” diye kısa tutacağız."]],
+  note:"Kaynak: Windsor.ai (Instagram), 12 Aralık 09:05 itibarıyla. Yeni paylaşımların rakamları ilk günlerde artmaya devam eder. Plan: Trial, ücret alınmıyor."}
+
 ];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -100,7 +115,7 @@ function show(i){
  cur=i;const d=R[i];
  $("sel").innerHTML=R.map((r,j)=>`<button type="button" data-i="${j}" aria-pressed="${j===i}">${esc(r.short)}</button>`).join("");
  $("h1").textContent=d.title;$("lede").textContent=d.lede;
- const r0=d.reels[0]||{};
+ const tv=d.reels.reduce((a,r)=>a+r.views,0)||1;const r0=d.reels.length?{watch:Math.round(d.reels.reduce((a,r)=>a+r.watch*r.views,0)/tv*10)/10,skip:Math.round(d.reels.reduce((a,r)=>a+r.skip*r.views,0)/tv*10)/10}:{};
  const fch=d.followersPrev==null?"ilk ölçüm":(d.followers-d.followersPrev>=0?"+":"")+(d.followers-d.followersPrev)+" değişim";
  const ks=[[nf(d.account.reach),"hesap erişimi ("+d.short+")"],[nf(d.reels.reduce((a,r)=>a+r.reach,0)),"Reels erişimi"],[r0.watch!=null?String(r0.watch).replace(".",",")+" sn":"–","ort. izlenme süresi"],["%"+(r0.skip!=null?Math.round(r0.skip):"–"),"ilk 3 sn'de geçen",r0.skip>60],[nf(d.stories.reduce((a,s)=>a+s.reach,0)),"story erişimi"],[nf(d.followers),"takipçi · "+fch]];
  $("kpis").innerHTML=ks.map(k=>`<div class="k${k[2]?" warn":""}"><div class="v">${esc(k[0])}</div><div class="l">${esc(k[1])}</div></div>`).join("");

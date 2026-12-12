@@ -20,3 +20,9 @@
 - reel1 (kuaför, Problem→Çözüm): 127 erişim, 172 izlenme, ort. izlenme 4,1 sn, ilk 3 sn kaydırma %84. Reels takip etmeyenlere ulaşıyor; sorun açılış. → Kanca 0. saniyede tam ekran olsun (fade-in yok), ilk karede sektör + soru.
 - Süreyi 15–16 sn'ye çek, sahne başına ≤4 sn; uzun giriş animasyonu yok.
 - Story (DM çağrısı): 18 erişim, 25 görüntülenme, 9 ileri geçme, 7 çıkış, 0 yanıt. → Dönüşümlü dene: soru story'si / sektör yazdıran DM çağrısı.
+
+## 12 Aralık 2026 (11 Aralık verisiyle)
+- 4 Reels toplam 54 erişim (10 Aralık'ta tek Reels 127). Günde 4 Reels'ta erişim bölünüyor olabilir; birkaç gün izle.
+- Ağırlıklı ort. izlenme 4,1 → 7,3 sn, etkileşim 9 → 18. Kanca 0. sn'de olunca izleyen kalıyor.
+- En iyi: sektöre seslenen liste (berber, 21:30): kaydırma %55, izlenme 8,7 sn. Bu formatı başka sektörlerle tekrarla.
+- Story (soru): 29 görüntülenme, 12 çıkış, 0 yanıt → story'yi tek soruya indir.
