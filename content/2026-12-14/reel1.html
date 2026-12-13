@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../templates/base.css"><style>
+.sc{position:absolute;left:84px;right:84px;top:250px;bottom:420px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.chip{margin-bottom:40px;font-size:38px}.chip i{font-size:34px}
+.hero{font-size:340px;line-height:1;margin-bottom:30px;align-self:flex-start;transform-origin:50% 80%}
+.hook{font-size:112px;font-weight:800;line-height:1.08;letter-spacing:-4px}
+.ttl{font-size:84px;font-weight:800;line-height:1.08;letter-spacing:-2.5px;margin-bottom:50px}
+.pill{display:flex;align-items:center;gap:26px;background:#fff;border-radius:999px;padding:26px 40px 26px 26px;font-size:44px;font-weight:700;margin-bottom:24px;box-shadow:0 18px 50px rgba(60,50,160,.12);align-self:flex-start}
+.pill .c{flex:none;width:70px;height:70px;border-radius:50%;background:#10B981;display:flex;align-items:center;justify-content:center}
+.sc.end{align-items:center;text-align:center}
+.mk{width:240px;height:240px}
+.endt{font-size:108px;font-weight:800;line-height:1.12;letter-spacing:-3px;margin-top:44px}
+.cta{margin-top:60px;height:130px;padding:0 70px;font-size:48px}
+.u{margin-top:36px;font-size:42px;font-weight:600;color:var(--muted);line-height:1.3}
+.st{display:flex;gap:30px;align-items:center;background:#fff;border-radius:38px;padding:30px 36px;margin-bottom:24px;box-shadow:0 18px 50px rgba(60,50,160,.12)}
+.st .n{flex:none;width:100px;height:100px;border-radius:30px;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:54px;font-weight:800}
+.st b{display:block;font-size:54px;font-weight:800;letter-spacing:-1.5px}.st span{display:block;font-size:34px;color:var(--muted);margin-top:4px}
+.bell{font-size:260px;line-height:1;margin-bottom:30px;transform-origin:50% 10%}
+</style></head><body><div class="blob b1"></div><div class="blob b2"></div>
+<div class="sc" id="s1"><span class="chip"><i>Veteriner klinikleri</i>hasta sahibinin gözünden</span>
+<div class="hero" id="h1">🐶</div><div class="hook">Aşı randevusu,<br><span class="g">30 saniyede.</span></div></div>
+<div class="sc" id="s2">
+ <div class="st" id="a1"><div class="n">1</div><div><b>Linke dokunur</b><span>Uygulama yok, üyelik yok</span></div></div>
+ <div class="st" id="a2"><div class="n">2</div><div><b>Karma aşı · 15 dk</b><span>Hizmeti seçer</span></div></div>
+ <div class="st" id="a3"><div class="n">3</div><div><b>Perşembe · 17:30</b><span>Boş saati seçer</span></div></div>
+ <div class="st" id="a4"><div class="n">4</div><div><b>Onay maili geldi</b><span>Yol tarifi linkiyle</span></div></div></div>
+<div class="sc" id="s3"><div class="bell" id="bl">🔔</div><div class="ttl" id="t3">Aşıdan önce<br><span class="g">hatırlatma kendiliğinden gider.</span></div></div>
+<div class="sc end" id="s9"><img class="mk" id="m9" src="../../brand/logo-mark.png"><div class="endt" id="e9">Randevu kaçmaz,<br><span class="g">aşı gecikmez.</span></div><div class="btn cta" id="c9">DM'den yazın 💬</div><div class="u" id="u9">Bilgi ve iletişim için<br>DM üzerinden mesaj atabilirsiniz.</div></div>
+<script src="../../templates/reel-core.js"></script><script>function bob(id,t,a){$(id).style.transform="translateY("+(-Math.abs(Math.sin(t*3.2))*a)+"px) rotate("+(Math.sin(t*3.2)*4)+"deg)";}
+window.render=function(t){
+ scene('s1',t,-1,2.8);scene('s2',t,2.45,9.2);scene('s3',t,8.85,11.6);scene('s9',t,11.25,15.6);
+ bob('h1',t,40);
+ inn('a1',t,2.6,60);inn('a2',t,4.1,60);inn('a3',t,5.6,60);inn('a4',t,7.1,60);
+ $('bl').style.transform='rotate('+(Math.sin(t*14)*14*cl((11.6-t)/2))+'deg)';inn('t3',t,9.2);
+ pop('m9',t,11.4);inn('e9',t,11.8);inn('c9',t,12.4);inn('u9',t,12.8,30);
+};render(0);</script></body></html>
