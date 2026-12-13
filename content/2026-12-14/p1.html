@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../templates/base.css">
+<style>
+html,body{height:1350px}
+.b2{bottom:-260px}
+.sl{position:absolute;left:84px;right:84px;top:110px;bottom:200px;display:none;flex-direction:column;justify-content:center}
+.sl.act{display:flex}
+.chip{font-size:36px;margin-bottom:40px}.chip i{font-size:32px}
+h1{font-size:110px;line-height:1.06}
+.sw{margin-top:50px;font-size:40px;font-weight:700;color:var(--muted)}
+.num{width:130px;height:130px;border-radius:38px;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:72px;font-weight:800;margin-bottom:36px}
+h2{font-size:86px;font-weight:800;line-height:1.06;letter-spacing:-2.5px}
+p.d{font-size:44px;line-height:1.35;color:var(--muted);margin-top:24px}
+.card{margin-top:50px;font-size:40px;font-weight:700;display:flex;align-items:center;gap:20px}
+.card small{margin-left:auto;font-size:24px;font-weight:600;color:#fff;background:var(--muted);border-radius:999px;padding:6px 16px}
+.bub{max-width:760px;border-radius:36px;padding:26px 34px;font-size:40px;font-weight:600;margin-top:22px;box-shadow:0 14px 40px rgba(60,50,160,.10)}
+.in{background:#fff;border-bottom-left-radius:10px}
+.out{background:var(--navy);color:#fff;align-self:flex-end;border-bottom-right-radius:10px}
+.out b{color:#B9C6FF}
+.end{align-items:center;text-align:center}
+.end img{width:200px;height:200px}
+.end h2{margin-top:40px}
+.cta{margin-top:50px;height:120px;padding:0 64px;font-size:46px}
+.u{margin-top:30px;font-size:38px;font-weight:600;color:var(--muted);line-height:1.3}
+.foot{bottom:80px}
+.pg{font-size:32px;font-weight:700;color:var(--muted)}
+</style></head><body><div class="blob b1"></div><div class="blob b2"></div>
+<div class="sl" id="x1"><span class="chip"><i>Pilates &amp; yoga stüdyoları</i>kaydedin</span>
+ <h1>Randevu linkinizi <span class="g">bu 3 yere</span> koyun.</h1><div class="sw">Kaydırın →</div></div>
+<div class="sl" id="x2"><div class="num">1</div><h2>Instagram<br>profil linki</h2>
+ <p class="d">Profilinizi gören kişi, DM yazmadan dersini ve saatini seçer.</p>
+ <div class="card">🔗 randevion.com.tr/studyonuz <small>örnek</small></div></div>
+<div class="sl" id="x3"><div class="num">2</div><h2>Google işletme<br>profili</h2>
+ <p class="d">Haritada sizi bulan, “randevu al” bağlantısından yerini ayırtır.</p>
+ <div class="card">📍 Google işletme profili · Randevu bağlantısı</div></div>
+<div class="sl" id="x4"><div class="num">3</div><h2>WhatsApp durumu<br>ve otomatik yanıt</h2>
+ <div class="bub in">“Yarın akşam reformer dersinde yer var mı?”</div>
+ <div class="bub out">Boş saatleri buradan görüp ayırtabilirsiniz: <b>randevion.com.tr/studyonuz</b></div>
+ <p class="d" style="font-size:30px">Örnek mesaj</p></div>
+<div class="sl end" id="x5"><img src="../../brand/logo-mark.png"><h2>Link çalışsın,<br><span class="g">siz derse girin.</span></h2>
+ <span class="btn cta">DM'den yazın 💬</span><div class="u">Bilgi ve iletişim için<br>DM üzerinden mesaj atabilirsiniz.</div></div>
+<div class="foot"><div class="brand"><img src="../../brand/logo-mark.png"><span>Randevi<span class="on">ON</span></span></div><span class="pg" id="pg"></span></div>
+<script>
+window.slide=function(n){for(let i=1;i<=5;i++)document.getElementById('x'+i).classList.toggle('act',i===n);document.getElementById('pg').textContent=n+' / 5';};slide(1);
+</script></body></html>

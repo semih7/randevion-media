@@ -22,21 +22,19 @@ RandeviON: Türkiye'de randevuyla çalışan işletmeler için web tabanlı onli
 ## Tasarım sistemi
 - `templates/base.css` (Outfit fontu, renkler): lacivert `#0A0F3D`, mor→mavi geçiş `#C04BF2 → #2563FF`, zemin lavanta `#F7F6FF`.
 - Örnekler (kullanıcı onayladı, stil referansı): `templates/examples/s1..s4.html` + `.jpg`, `templates/examples/reel.html`.
-- Story: 1080×1920 JPEG. Metin üst 230 px ve alt 300 px dışında. Altta logo + wordmark ("Randevi" + gradyan "ON") ve sağda `randevion.com.tr` ya da `@randevion`.
+- Post: 1080×1350 JPEG (4:5), `python3 tools/render.py post content/D/p1.html content/D/p1 N` → p1_1..N.jpg; karuselde HTML `window.slide(n)` tanımlar (sınıf adı olarak `.on` kullanma, base.css'te gradyan yazı). Altta logo + wordmark ve sayfa numarası. (Story artık kullanılmıyor.)
 - Reels ortak yardımcıları: `templates/reel-core.js` (scene, inn, pop, count). Örnek Reels'lar: `content/2026-12-10/reel1..4.html`, `content/2026-12-11/reel5.html`.
 - Reels: 1080×1920 MP4, 30 fps, 14–20 sn, `window.render(t)` ile deterministik animasyon, sahneler arası örtüşen geçiş. Reels sessiz olmaz: videoya kilitli özgün müzik eklenir (tools/score.py; kullanıcı 11 Aralık'ta müziği seçti). Son sahne logo + DM çağrısı.
 - Her gün yeni HTML yaz; örneklerin yapısını ve sınıflarını kopyala, içeriği değiştir. Aynı başlık/kurgu tekrar etmesin.
 
-## Günlük şablon (11 Aralık 2026'dan itibaren: günde 4 Reels + 1 story)
-Amaç: Reels'larla hedef kitleye (randevulu çalışan işletme sahipleri) ulaşıp DM'den müşteri kazanmak.
+## Günlük şablon (14 Aralık 2026'dan itibaren: günde 2 Reels + 1 post, story YOK)
+Amaç: Reels'larla hedef kitleye (randevulu çalışan işletme sahipleri) ulaşıp DM'den müşteri kazanmak. Saatler ilk ölçümlerde en çok erişim/etkileşim alan saatlerden seçildi (10–12 Aralık: 12:00 ve 21:30 en yüksek erişim ve izlenme); veriye göre gözden geçir, değiştirmeden önce kullanıcıya sor.
 
 | Saat (İstanbul) | Tür | Not |
 |---|---|---|
-| 08:00 | Reels 1 | Sabah işe başlarken: klinik / danışmanlık sektörleri (diş, diyetisyen, psikolog, veteriner) ya da genel |
-| 12:00 | Reels 2 | Öğle arası: hesap / ipucu / liste türü kısa ve öğretici |
-| 18:00 | Story | Takipçiye: soru story'si ya da DM çağrısı (dönüşümlü); bazen günün bir Reels'ına yönlendirme |
-| 19:00 | Reels 3 | Akşam: güzellik / kuaför / berber / spa / stüdyo |
-| 21:30 | Reels 4 | Gün bitmişken: önce-sonra, duygusal "gün bitmiyor" kurgusu ya da sektöre seslenen liste |
+| 12:00 | Reels 1 | Öğle arası: klinik/danışmanlık (diş, diyetisyen, psikolog, veteriner) ya da hesap/ipucu/liste |
+| 19:00 | Post | Feed post (1080×1350 JPEG): tek görsel ya da 2–10 kartlık karusel (ipucu, liste, örnek arayüz, SSS). Kaydedilmeye ve DM'e yönelik. |
+| 21:30 | Reels 2 | Akşam: güzellik / kuaför / berber / spa / stüdyo ya da duygusal "gün bitmiyor" / önce-sonra |
 
 Reels format havuzu (aynı gün aynı format iki kez olmasın): Problem→Çözüm · Müşterinin gözünden (linkten onay mailine) · Önce/Sonra · Maliyet hesabı (örnek hesap) · Sektöre seslenen liste ("Berberler: bu 3 şeyi yaşıyorsunuz") · Özellik yakın plan · SSS ("Müşterim uygulama indirmek zorunda mı?") · Mit/gerçek · "X saniyede kurulum/randevu" sayacı · Marka/slogan.
 Sektör rotasyonu: kuaför, berber, güzellik salonu, diş kliniği, diyetisyen, psikolog, pilates/yoga, spa, veteriner. Bir günde en az 3 farklı sektöre seslen; bir sektöre ait Reels'larda o sektörün dili ve örnekleri olsun (fade, dolgu, seans, kontrol muayenesi…).
@@ -49,7 +47,7 @@ Sektör rotasyonu: kuaför, berber, güzellik salonu, diş kliniği, diyetisyen,
 - Ölçüm sonrası: ilk 3 sn kaydırma oranı yüksekse kancayı güçlendir; ortalama izlenme düşükse kısalt; hangi sektör/format daha çok erişim ve DM getiriyorsa ona ağırlık ver, ama sektör çeşitliliğini koru. Dersleri data/learnings.md'ye yaz.
 
 ## Klasörler
-- `content/YYYY-MM-DD/` — o günün dosyaları: `reelN.html`/`reelN.mp4` (4 adet), `s1.html`/`s1.jpg`, `plan.json`. Her öğede `audience` (hedef sektör) alanı olsun.
+- `content/YYYY-MM-DD/` — o günün dosyaları: `reel1/reel2.html` + `.mp4`, `p1.html` + `p1_N.jpg`, `music_specs.json`, `plan.json`. Her öğede `audience` (hedef sektör) alanı olsun.
 - `plan.json` şeması: `{"date","status":"pending|approved|rejected","items":[{"slot":"08:00","kind":"story","file":"s1.jpg","topic":"...","media_id":null,"posted_at":null}, … {"slot":"19:00","kind":"reel","file":"reel.mp4","caption":"...","topic":"...","format":"..."}],"approved_at":null,"notes":""}`
 - `data/insights/YYYY-MM-DD.json` — o günün paylaşımlarının ölçüm verisi.
 - `data/learnings.md` — performanstan çıkan kısa dersler (hangi format/sektör/başlık tipi iyi gitti). Her optimizasyonda güncelle.
@@ -66,7 +64,7 @@ Commit kimliği: `git -c user.name=semih7 -c user.email=55798742+semih7@users.no
 
 ## Instagram (Windsor.ai for Social Media bağlantısı)
 - connector `instagram`, hesap `17841446208787430` (randevion).
-- Story: `execute_action` action `create_story`, params `{"image_url": "https://semih7.github.io/randevion-media/content/D/s1.jpg"}`.
+- Post: tek görsel `create_image_post` `{"image_url": ".../content/D/p1_1.jpg", "caption": "..."}`; karusel `create_carousel_post` `{"image_urls": [".../p1_1.jpg", …], "caption": "..."}`.
 - Reels: action `create_video_post`, params `{"video_url": ".../reel.mp4", "caption": "...", "share_to_feed": true, "thumb_offset": 1500}`.
 - Paylaşmadan önce URL'nin yayında olduğunu doğrula (push'tan sonra 1–2 dk bekle). Dönen media id'yi `plan.json`'a yaz, commit et.
 - Ölçüm: `get_data` ile Reels için media_reach, media_views, media_like_count, media_comments_count, media_saved, media_shares, media_reel_avg_watch_time, media_reel_skip_rate; story için story_reach, story_views, story_taps_forward, story_taps_back, story_exits, story_replies (story verisi 24 saatte silinir — süresi dolmadan kaydet). Hesap geneli: reach, views, accounts_engaged, follower_count.

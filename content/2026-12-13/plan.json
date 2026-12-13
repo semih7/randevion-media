@@ -34,7 +34,8 @@
       "format": "Soru story'si",
       "topic": "Hangi sektördesiniz? (9 sektör) + DM",
       "media_id": null,
-      "posted_at": null
+      "posted_at": null,
+      "status": "cancelled"
     },
     {
       "slot": "19:00",
@@ -46,7 +47,8 @@
       "audio": "videoya kilitli müzik",
       "caption": "Spa ve masaj salonları için online rezervasyon 🌿\nMasajın ortasında çalan telefon ya müşterinin rahatlığını bozar ya da yeni rezervasyonu kaçırır. Müşteri masaj türünü ve saati linkten seçsin; onay ve hatırlatma otomatik gitsin.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSeans sırasında telefona bakıyor musunuz? 👇\n\n#spa #masaj #randevusistemi #onlinerandevu #randevion",
       "media_id": null,
-      "posted_at": null
+      "posted_at": null,
+      "status": "cancelled"
     },
     {
       "slot": "21:30",
@@ -62,5 +64,5 @@
     }
   ],
   "approved_at": "2026-12-12T11:07+03:00",
-  "notes": "11 Aralık verisi: en iyi format sektöre seslenen liste (08:00'de diş kliniğiyle tekrar). Kanca 0. sn'de; story tek soruya indirildi. Tüm Reels'larda videoya kilitli müzik. Kullanıcı onayladı."
+  "notes": "11 Aralık verisi: en iyi format sektöre seslenen liste (08:00'de diş kliniğiyle tekrar). Kanca 0. sn'de; story tek soruya indirildi. Tüm Reels'larda videoya kilitli müzik. Kullanıcı onayladı. 13 Aralık 11:00: kullanıcı yeni yapıya geçti (günde 2 Reels 12:00 + 21:30, story yerine post); 18:00 story ve 19:00 Reels iptal edildi."
 }
