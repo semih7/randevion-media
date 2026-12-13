@@ -26,3 +26,9 @@
 - Ağırlıklı ort. izlenme 4,1 → 7,3 sn, etkileşim 9 → 18. Kanca 0. sn'de olunca izleyen kalıyor.
 - En iyi: sektöre seslenen liste (berber, 21:30): kaydırma %55, izlenme 8,7 sn. Bu formatı başka sektörlerle tekrarla.
 - Story (soru): 29 görüntülenme, 12 çıkış, 0 yanıt → story'yi tek soruya indir.
+
+## 13 Aralık 2026 (12 Aralık verisiyle)
+- Hesap erişimi 217 (en yüksek). Veteriner (132) ve pilates (83) Reels'leri takip etmeyenlere gitti ama kaydırma %88–89, izlenme 2,2–2,4 sn: yabancı izleyici metin ağırlıklı ilk kareyi okumadan geçiyor.
+- Az gösterilen diyetisyen ve güzellik Reels'leri daha iyi tuttu (%62 geçiş, 5–6 sn) → takipçiye yakın kitle içeriği izliyor.
+- Ders: ilk kare yabancıyı durdurmalı: hareket + büyük görsel (saat/takvim/rakam), tek satır yazı.
+- Story: DM çağrısı (somut link örneği) soru story'sinden iyi: çıkış 12 → 6. Yanıt hâlâ 0.

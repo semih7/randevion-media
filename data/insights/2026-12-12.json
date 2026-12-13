@@ -77,5 +77,21 @@
       "media_reel_skip_rate": 0.892,
       "media_reel_total_interactions": 2
     }
-  ]
+  ],
+  "report": {
+    "generated_at": "2026-12-13T09:06+03:00",
+    "account": {
+      "2026-12-12": {
+        "reach": 217,
+        "views": 383,
+        "accounts_engaged": 5,
+        "total_interactions": 17
+      }
+    },
+    "followers_count_on_2026-12-13": 26,
+    "reels_total_reach": 243,
+    "weighted_avg_watch_s": 2.9,
+    "weighted_skip_rate": 0.841,
+    "windsor_plan": "Trial, is_paid false"
+  }
 }
