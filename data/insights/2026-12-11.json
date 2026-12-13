@@ -102,5 +102,31 @@
     "weighted_skip_rate": 0.781,
     "best": "21:30 berber listesi (skip 54.5%, 8.7 sn)",
     "windsor_plan": "Trial, is_paid false"
+  },
+  "update_2026-12-13": {
+    "18031427930870941": {
+      "reach": 13,
+      "views": 25,
+      "watch_ms": 6285,
+      "skip": 0.625
+    },
+    "18348558106277879": {
+      "reach": 14,
+      "views": 36,
+      "watch_ms": 4967,
+      "skip": 0.85
+    },
+    "18118839601843018": {
+      "reach": 17,
+      "views": 36,
+      "watch_ms": 5269,
+      "skip": 0.81
+    },
+    "18291818326290865": {
+      "reach": 17,
+      "views": 46,
+      "watch_ms": 6598,
+      "skip": 0.833
+    }
   }
 }

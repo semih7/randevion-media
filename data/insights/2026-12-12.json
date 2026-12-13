@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-12",
+  "measured_at": "2026-12-13T07:45+03:00",
+  "source": "Windsor.ai (Instagram), OLCUM",
+  "stories": [
+    {
+      "slot": "18:00",
+      "file": "s1.jpg",
+      "story_id": "18125966482940487",
+      "story_timestamp": "2026-12-12T15:01:28+0000",
+      "story_reach": 18,
+      "story_views": 25,
+      "story_taps_forward": 10,
+      "story_taps_back": null,
+      "story_exits": 6,
+      "story_replies": 0
+    }
+  ],
+  "reels": [
+    {
+      "slot": "08:00",
+      "file": "reel1.mp4",
+      "media_id": "18240355012325097",
+      "audio": "müzik",
+      "media_reach": 15,
+      "media_views": 30,
+      "media_like_count": 4,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time_ms": 6106,
+      "media_reel_skip_rate": 0.632,
+      "media_reel_total_interactions": 4
+    },
+    {
+      "slot": "12:00",
+      "file": "reel2.mp4",
+      "media_id": "18007435902047678",
+      "audio": "müzik",
+      "media_reach": 82,
+      "media_views": 100,
+      "media_like_count": 3,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time_ms": 2341,
+      "media_reel_skip_rate": 0.886,
+      "media_reel_total_interactions": 3
+    },
+    {
+      "slot": "19:00",
+      "file": "reel3.mp4",
+      "media_id": "17970932109218199",
+      "audio": "müzik",
+      "media_reach": 13,
+      "media_views": 23,
+      "media_like_count": 3,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time_ms": 5416,
+      "media_reel_skip_rate": 0.615,
+      "media_reel_total_interactions": 3
+    },
+    {
+      "slot": "21:30",
+      "file": "reel4.mp4",
+      "media_id": "18222297565359129",
+      "audio": "müzik",
+      "media_reach": 132,
+      "media_views": 157,
+      "media_like_count": 2,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time_ms": 2225,
+      "media_reel_skip_rate": 0.892,
+      "media_reel_total_interactions": 2
+    }
+  ]
+}
