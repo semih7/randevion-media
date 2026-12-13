@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "status": "pending",
+  "status": "approved",
   "items": [
     {
       "slot": "12:00",
@@ -39,8 +39,8 @@
       "posted_at": null
     }
   ],
-  "approved_at": null,
-  "notes": "12 Aralık verisi: takip etmeyenler metin ağırlıklı ilk kareyi geçiyor → ilk karede hareketli büyük görsel + tek satır kanca. Veteriner ve pilates erişim aldı, tekrar rotasyonda. Story DM çağrısı (çıkış daha düşük). Tüm Reels müzikli. 13 Aralık: yeni yapıya göre yeniden düzenlendi (12:00 Reels, 19:00 post, 21:30 Reels; story yok). Pilates Reels'ı karusel posta dönüştü; pilates ve kuaför Reels'ları yedekte.",
+  "approved_at": "2026-12-13T11:53+03:00",
+  "notes": "12 Aralık verisi: takip etmeyenler metin ağırlıklı ilk kareyi geçiyor → ilk karede hareketli büyük görsel + tek satır kanca. Veteriner ve pilates erişim aldı, tekrar rotasyonda. Story DM çağrısı (çıkış daha düşük). Tüm Reels müzikli. 13 Aralık: yeni yapıya göre yeniden düzenlendi (12:00 Reels, 19:00 post, 21:30 Reels; story yok). Pilates Reels'ı karusel posta dönüştü; pilates ve kuaför Reels'ları yedekte. Kullanıcı yeni yapıyla onayladı.",
   "reserve": [
     {
       "slot": "12:00",
