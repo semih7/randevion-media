@@ -123,6 +123,20 @@ const R=[
   next:[["İlk kareyi yabancıya göre kur","Takip etmeyenler metni okumadan geçiyor. İlk karede hareket ve büyük bir görsel (saat, takvim, rakam) olacak; yazı tek satıra inecek."],["Erişim alan sektörler","Veteriner ve pilates Reels'leri takip etmeyenlere ulaştı; bu sektörleri rotasyonda sık tutacağız."],["Story'de DM çağrısı daha iyi","Çıkış 12'den 6'ya düştü; soru yerine somut örnek gösteren DM story'si daha iyi tutuyor. Yanıt hâlâ yok."]],
   note:"Kaynak: Windsor.ai (Instagram), 13 Aralık 09:05 itibarıyla. Yeni paylaşımların rakamları ilk günlerde artmaya devam eder. Plan: Trial, ücret alınmıyor."}
 
+ ,{day:"13 Aralık 2026",short:"13 Ara",
+  title:"Yeni yapıya geçiş günü: 3 Reels yayında, erişim verisi henüz gelmedi",
+  lede:"13 Aralık'ta 08:00, 12:00 ve 21:30'da 3 Reels paylaşıldı; 18:00 story'si ve 19:00 Reels'ı yeni yapıya geçerken iptal edildi. Instagram bu Reels'lerin erişim ve izlenme verisini henüz vermedi, hesap geneli verisi de şu an çekilemiyor. Beğeniler geldi: toplam 11 beğeni, diş kliniği Reels'inde ilk kaydetme (1). Rakamlar gelince bu sayfa güncellenecek.",
+  followers:26,followersPrev:26,
+  account:{reach:null,views:null,engaged:null,interactions:null},
+  reach7:[["7 Ara",0],["8 Ara",0],["9 Ara",0],["10 Ara",131],["11 Ara",25],["12 Ara",217],["13 Ara",null]],
+  reels:[
+   {slot:"08:00",aud:"Diş kliniği",topic:"“Bu 3 şey size tanıdık geliyorsa izleyin”",reach:null,views:null,like:4,com:0,save:1,share:0,watch:null,skip:null},
+   {slot:"12:00",aud:"Kuaför",topic:"30 saniyelik randevu sayacı",reach:null,views:null,like:3,com:0,save:0,share:0,watch:null,skip:null},
+   {slot:"21:30",aud:"Berber, kuaför",topic:"“Pazar 22:00. Siz dinleniyor musunuz?” (önce/sonra)",reach:null,views:null,like:4,com:0,save:0,share:0,watch:null,skip:null}],
+  stories:[],posts:[],
+  next:[["Yeni yapı başladı","14 Aralık'tan itibaren günde 2 Reels (12:00, 21:30) ve 19:00'da post; story yok."],["İlk kaydetme","Diş kliniği listesi ilk kaydetmeyi aldı; liste/ipucu içerikleri post olarak da denenecek (bugün pilates karuseli)."],["Veri gecikmesi","Erişim ve izlenme gelince sayfa yeniden güncellenecek."]],
+  note:"Kaynak: Windsor.ai (Instagram), 14 Aralık 09:05 itibarıyla. Erişim/izlenme ve hesap geneli verisi şu an alınamıyor (Windsor hata döndürdü); 13:05'te yeniden denenecek. Plan: Trial, ücret alınmıyor."}
+
 ];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -132,16 +146,17 @@ function show(i){
  cur=i;const d=R[i];
  $("sel").innerHTML=R.map((r,j)=>`<button type="button" data-i="${j}" aria-pressed="${j===i}">${esc(r.short)}</button>`).join("");
  $("h1").textContent=d.title;$("lede").textContent=d.lede;
- const tv=d.reels.reduce((a,r)=>a+r.views,0)||1;const r0=d.reels.length?{watch:Math.round(d.reels.reduce((a,r)=>a+r.watch*r.views,0)/tv*10)/10,skip:Math.round(d.reels.reduce((a,r)=>a+r.skip*r.views,0)/tv*10)/10}:{};
+ const tv=d.reels.reduce((a,r)=>a+(r.views||0),0);const r0=tv?{watch:Math.round(d.reels.reduce((a,r)=>a+r.watch*r.views,0)/tv*10)/10,skip:Math.round(d.reels.reduce((a,r)=>a+r.skip*r.views,0)/tv*10)/10}:{};
  const fch=d.followersPrev==null?"ilk ölçüm":(d.followers-d.followersPrev>=0?"+":"")+(d.followers-d.followersPrev)+" değişim";
- const ks=[[nf(d.account.reach),"hesap erişimi ("+d.short+")"],[nf(d.reels.reduce((a,r)=>a+r.reach,0)),"Reels erişimi"],[r0.watch!=null?String(r0.watch).replace(".",",")+" sn":"–","ort. izlenme süresi"],["%"+(r0.skip!=null?Math.round(r0.skip):"–"),"ilk 3 sn'de geçen",r0.skip>60],[nf((d.posts&&d.posts.length?d.posts:d.stories||[]).reduce((a,s)=>a+s.reach,0)),(d.posts&&d.posts.length?"post erişimi":"story erişimi")],[nf(d.followers),"takipçi · "+fch]];
+ const sumOrNull=(arr,k)=>arr.some(x=>x[k]!=null)?arr.reduce((a,x)=>a+(x[k]||0),0):null;const side=(d.posts&&d.posts.length)?[nf(sumOrNull(d.posts,"reach")),"post erişimi"]:((d.stories||[]).length?[nf(sumOrNull(d.stories,"reach")),"story erişimi"]:[nf(sumOrNull(d.reels,"like")),"Reels beğenisi"]);
+ const ks=[[nf(d.account.reach),"hesap erişimi ("+d.short+")"],[nf(sumOrNull(d.reels,"reach")),"Reels erişimi"],[r0.watch!=null?String(r0.watch).replace(".",",")+" sn":"–","ort. izlenme süresi"],[r0.skip!=null?"%"+Math.round(r0.skip):"–","ilk 3 sn'de geçen",r0.skip>60],side,[nf(d.followers),"takipçi · "+fch]];
  $("kpis").innerHTML=ks.map(k=>`<div class="k${k[2]?" warn":""}"><div class="v">${esc(k[0])}</div><div class="l">${esc(k[1])}</div></div>`).join("");
- const keep=Math.round(100-(r0.skip||0));
- $("dotT").textContent=`100 izlenmenin ${100-keep}'i ilk 3 saniyede geçti`;
+ const keep=r0.skip==null?0:Math.round(100-r0.skip);
+ $("dotT").textContent=r0.skip==null?"İzlenme verisi henüz gelmedi":`100 izlenmenin ${100-keep}'i ilk 3 saniyede geçti`;
  $("dots").innerHTML=Array.from({length:100},(_,j)=>`<i class="${j<keep?"keep":""}"></i>`).join("");
  const last=d.reach7[d.reach7.length-1],prev=d.reach7.slice(0,-1).reduce((a,x)=>a+x[1],0);
  $("chT").textContent=`Erişim ${esc(last[0])}: ${nf(last[1])} (önceki 6 gün toplam ${nf(prev)})`;
- $("reels").innerHTML=d.reels.map(r=>`<tr><td><div class="t">${esc(r.slot)} · ${esc(r.aud)}</div><div class="a">${esc(r.topic)}</div></td><td class="n" data-l="Erişim">${nf(r.reach)}</td><td class="n" data-l="İzlenme">${nf(r.views)}</td><td class="n" data-l="Beğeni">${nf(r.like)}</td><td class="n" data-l="Yorum">${nf(r.com)}</td><td class="n" data-l="Kayıt">${nf(r.save)}</td><td class="n" data-l="Paylaşım">${nf(r.share)}</td><td class="n" data-l="Ort. izlenme">${esc(String(r.watch).replace(".",","))} sn</td><td class="n${r.skip>60?" bad":""}" data-l="İlk 3 sn geçen">%${esc(String(r.skip).replace(".",","))}</td></tr>`).join("")||`<tr><td colspan="9">Bu gün Reels paylaşılmadı.</td></tr>`;
+ $("reels").innerHTML=d.reels.map(r=>`<tr><td><div class="t">${esc(r.slot)} · ${esc(r.aud)}</div><div class="a">${esc(r.topic)}</div></td><td class="n" data-l="Erişim">${nf(r.reach)}</td><td class="n" data-l="İzlenme">${nf(r.views)}</td><td class="n" data-l="Beğeni">${nf(r.like)}</td><td class="n" data-l="Yorum">${nf(r.com)}</td><td class="n" data-l="Kayıt">${nf(r.save)}</td><td class="n" data-l="Paylaşım">${nf(r.share)}</td><td class="n" data-l="Ort. izlenme">${r.watch==null?"–":esc(String(r.watch).replace(".",","))+" sn"}</td><td class="n${r.skip>60?" bad":""}" data-l="İlk 3 sn geçen">${r.skip==null?"–":"%"+esc(String(r.skip).replace(".",","))}</td></tr>`).join("")||`<tr><td colspan="9">Bu gün Reels paylaşılmadı.</td></tr>`;
  $("stories").innerHTML=d.stories.map(s=>`<tr><td><div class="t">${esc(s.slot)}</div><div class="a">${esc(s.topic)}</div></td><td class="n" data-l="Erişim">${nf(s.reach)}</td><td class="n" data-l="Görüntülenme">${nf(s.views)}</td><td class="n" data-l="İleri geçme">${nf(s.fwd)}</td><td class="n" data-l="Çıkış">${nf(s.exit)}</td><td class="n" data-l="Yanıt">${nf(s.rep)}</td></tr>`).join("")||`<tr><td colspan="6">Bu gün story paylaşılmadı.</td></tr>`;
  const ps=d.posts||[];$("postBox").hidden=!ps.length;$("storyBox").hidden=!(d.stories||[]).length;
  $("posts").innerHTML=ps.map(q=>`<tr><td><div class="t">${esc(q.slot)} · ${esc(q.type||"Post")}</div><div class="a">${esc(q.topic)}</div></td><td class="n" data-l="Erişim">${nf(q.reach)}</td><td class="n" data-l="Görüntülenme">${nf(q.views)}</td><td class="n" data-l="Beğeni">${nf(q.like)}</td><td class="n" data-l="Yorum">${nf(q.com)}</td><td class="n" data-l="Kayıt">${nf(q.save)}</td><td class="n" data-l="Paylaşım">${nf(q.share)}</td></tr>`).join("");
