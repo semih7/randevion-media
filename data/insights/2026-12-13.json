@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-13",
+  "measured_at": "2026-12-14T07:45+03:00",
+  "source": "Windsor.ai (Instagram), OLCUM",
+  "note": "Erişim/izlenme alanları Windsor önbelleğinde henüz 0 geliyor (deneme planında anlık yenileme yok); beğeni ve kaydetme gelmiş. 09:05 raporunda yeniden çekilecek.",
+  "stories": [],
+  "cancelled": [
+    "18:00 story",
+    "19:00 Reels"
+  ],
+  "reels": [
+    {
+      "slot": "08:00",
+      "file": "reel1.mp4",
+      "media_id": "17937730212423603",
+      "media_reach": 0,
+      "media_views": 0,
+      "media_like_count": 4,
+      "media_comments_count": 0,
+      "media_saved": 1,
+      "media_shares": 0
+    },
+    {
+      "slot": "12:00",
+      "file": "reel2.mp4",
+      "media_id": "18151051201585256",
+      "media_reach": 0,
+      "media_views": 0,
+      "media_like_count": 3,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0
+    },
+    {
+      "slot": "21:30",
+      "file": "reel4.mp4",
+      "media_id": "18124049593973389",
+      "media_reach": 0,
+      "media_views": 0,
+      "media_like_count": 4,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0
+    }
+  ]
+}
