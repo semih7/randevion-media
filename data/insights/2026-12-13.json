@@ -2,7 +2,7 @@
   "date": "2026-12-13",
   "measured_at": "2026-12-14T07:45+03:00",
   "source": "Windsor.ai (Instagram), OLCUM",
-  "note": "Erişim/izlenme alanları Windsor önbelleğinde henüz 0 geliyor (deneme planında anlık yenileme yok); beğeni ve kaydetme gelmiş. 09:05 raporunda yeniden çekilecek.",
+  "note": "Reels bazında erişim/izlenme 14 Aralık 13:05'te hâlâ 0 (Windsor önbelleği ~4 sa); hesap geneli verisi geldi.",
   "stories": [],
   "cancelled": [
     "18:00 story",
@@ -42,5 +42,19 @@
       "media_saved": 0,
       "media_shares": 0
     }
-  ]
+  ],
+  "account_2026-12-14_13:05": {
+    "2026-12-13": {
+      "reach": 168,
+      "views": 221,
+      "accounts_engaged": 6,
+      "total_interactions": 11
+    },
+    "2026-12-12": {
+      "reach": 256,
+      "views": 428,
+      "accounts_engaged": 6,
+      "total_interactions": 19
+    }
+  }
 }
