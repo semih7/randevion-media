@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "status": "pending",
+  "status": "approved",
   "items": [
     {
       "slot": "12:00",
@@ -40,6 +40,6 @@
       "source": "14 Aralık yedeği (reel3)"
     }
   ],
-  "approved_at": null,
-  "notes": "Yeni yapı: 12:00 Reels, 19:00 post, 21:30 Reels. 21:30 Reels'i 14 Aralık yedeğinden (kuaför personel takvimi). 13 Aralık diş kliniği listesi ilk kaydetmeyi aldı → liste/ipucu içeriği karusel post olarak. Tüm Reels müzikli."
+  "approved_at": "2026-12-14T10:40+03:00",
+  "notes": "Yeni yapı: 12:00 Reels, 19:00 post, 21:30 Reels. 21:30 Reels'i 14 Aralık yedeğinden (kuaför personel takvimi). 13 Aralık diş kliniği listesi ilk kaydetmeyi aldı → liste/ipucu içeriği karusel post olarak. Tüm Reels müzikli. Kullanıcı onayladı."
 }
