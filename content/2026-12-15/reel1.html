@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../templates/base.css"><style>
+.sc{position:absolute;left:84px;right:84px;top:250px;bottom:420px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.chip{margin-bottom:40px;font-size:38px}.chip i{font-size:34px}
+.hero{font-size:320px;line-height:1;margin-bottom:30px;align-self:flex-start}
+.hook{font-size:104px;font-weight:800;line-height:1.08;letter-spacing:-3.5px}
+.row{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:30px;padding:28px 40px;margin-bottom:18px;box-shadow:0 18px 50px rgba(60,50,160,.10)}
+.row span{font-size:42px;color:var(--muted)}
+.row b{font-size:64px;font-weight:800;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.res{margin-top:20px;background:var(--navy);color:#fff;border-radius:36px;padding:40px;text-align:center}
+.res span{font-size:38px;opacity:.75;display:block}
+.res b{font-size:124px;font-weight:800;letter-spacing:-4px;display:block;margin-top:6px;font-variant-numeric:tabular-nums}
+.note{font-size:30px;color:#8A8DAE;margin-top:18px;text-align:center}
+.ttl{font-size:84px;font-weight:800;line-height:1.08;letter-spacing:-2.5px;margin-bottom:50px}
+.pill{display:flex;align-items:center;gap:26px;background:#fff;border-radius:999px;padding:26px 40px 26px 26px;font-size:44px;font-weight:700;margin-bottom:24px;box-shadow:0 18px 50px rgba(60,50,160,.12);align-self:flex-start}
+.pill .c{flex:none;width:70px;height:70px;border-radius:50%;background:#10B981;display:flex;align-items:center;justify-content:center}
+.sc.end{align-items:center;text-align:center}
+.mk{width:240px;height:240px}
+.endt{font-size:108px;font-weight:800;line-height:1.12;letter-spacing:-3px;margin-top:44px}
+.cta{margin-top:60px;height:130px;padding:0 70px;font-size:48px}
+.u{margin-top:36px;font-size:42px;font-weight:600;color:var(--muted);line-height:1.3}
+</style></head><body><div class="blob b1"></div><div class="blob b2"></div>
+<div class="sc" id="s1"><span class="chip"><i>Diyetisyenler</i>örnek hesap</span>
+<div class="hero" id="h1">💸</div><div class="hook">Gelmeyen danışan<br><span class="g">ayda kaça mal oluyor?</span></div></div>
+<div class="sc" id="s2">
+ <div class="row" id="a1"><span>Günde seans</span><b>8</b></div>
+ <div class="row" id="a2"><span>Gelmeyen oranı</span><b>%10</b></div>
+ <div class="row" id="a3"><span>Ayda iş günü</span><b>22</b></div>
+ <div class="row" id="a4"><span>Seans ücreti</span><b>800 TL</b></div>
+ <div class="res" id="rs"><span>Ayda boş kalan seans geliri</span><b>≈ <span id="nm" style="display:inline;font-size:inherit;opacity:1">0</span> TL</b></div>
+ <div class="note" id="nt">Örnek hesap: 8 × %10 × 22 ≈ 17,6 seans × 800 TL</div></div>
+<div class="sc" id="s3"><div class="ttl" id="t3">Hatırlatma bu<br><span class="g">boşlukları kapatır.</span></div>
+ <div class="pill" id="p1"><span class="c"><svg viewBox="0 0 24 24" width="40" height="40"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Seanstan önce mail + WhatsApp</div>
+ <div class="pill" id="p2"><span class="c"><svg viewBox="0 0 24 24" width="40" height="40"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Yol tarifli onay maili</div>
+ <div class="pill" id="p3"><span class="c"><svg viewBox="0 0 24 24" width="40" height="40"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Danışan saati kendisi seçer</div></div>
+<div class="sc end" id="s9"><img class="mk" id="m9" src="../../brand/logo-mark.png"><div class="endt" id="e9">Boş seans<br><span class="g">kalmasın.</span></div><div class="btn cta" id="c9">DM'den yazın 💬</div><div class="u" id="u9">Bilgi ve iletişim için<br>DM üzerinden mesaj atabilirsiniz.</div></div>
+<script src="../../templates/reel-core.js"></script><script>
+window.render=function(t){
+ scene('s1',t,-1,2.8);scene('s2',t,2.45,8.4);scene('s3',t,8.05,11.6);scene('s9',t,11.25,15.6);
+ $('h1').style.transform='translateY('+(-Math.abs(Math.sin(t*3.2))*40)+'px) rotate('+(Math.sin(t*3.2)*8)+'deg)';
+ inn('a1',t,2.6,40);inn('a2',t,3.3,40);inn('a3',t,4.0,40);inn('a4',t,4.7,40);pop('rs',t,5.4);
+ $('nm').textContent=Math.round(14080*eo((t-5.6)/1.4)/10)*10>0?(Math.round(14080*eo((t-5.6)/1.4)/10)*10).toLocaleString('tr-TR'):'0';inn('nt',t,6.6,20);
+ inn('t3',t,8.2);inn('p1',t,9.0,60);inn('p2',t,9.7,60);inn('p3',t,10.4,60);
+ pop('m9',t,11.4);inn('e9',t,11.8);inn('c9',t,12.4);inn('u9',t,12.8,30);
+};render(0);</script></body></html>

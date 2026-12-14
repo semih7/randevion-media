@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../templates/base.css">
+<style>
+html,body{height:1350px}
+.b2{bottom:-260px}
+.sl{position:absolute;left:84px;right:84px;top:110px;bottom:200px;display:none;flex-direction:column;justify-content:center}
+.sl.act{display:flex}
+.chip{font-size:36px;margin-bottom:40px}.chip i{font-size:32px}
+h1{font-size:108px;line-height:1.06}
+.sw{margin-top:50px;font-size:40px;font-weight:700;color:var(--muted)}
+.num{width:130px;height:130px;border-radius:38px;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:72px;font-weight:800;margin-bottom:36px}
+h2{font-size:84px;font-weight:800;line-height:1.08;letter-spacing:-2.5px}
+p.d{font-size:44px;line-height:1.35;color:var(--muted);margin-top:24px}
+.card{margin-top:44px;font-size:38px;font-weight:700;display:flex;align-items:center;gap:20px}
+.card small{margin-left:auto;font-size:24px;font-weight:600;color:#fff;background:var(--muted);border-radius:999px;padding:6px 16px}
+.end{align-items:center;text-align:center}
+.end img{width:200px;height:200px}
+.end h2{margin-top:40px}
+.cta{margin-top:50px;height:120px;padding:0 64px;font-size:46px}
+.u{margin-top:30px;font-size:38px;font-weight:600;color:var(--muted);line-height:1.3}
+.foot{bottom:80px}
+.pg{font-size:32px;font-weight:700;color:var(--muted)}
+</style></head><body><div class="blob b1"></div><div class="blob b2"></div>
+<div class="sl" id="x1"><span class="chip"><i>Randevulu işletmeler</i>kaydedin</span>
+ <h1>Gelmeyen müşteriyi azaltmanın <span class="g">4 yolu.</span></h1><div class="sw">Kaydırın →</div></div>
+<div class="sl" id="x2"><div class="num">1</div><h2>Bir gün önce<br>hatırlatın.</h2>
+ <p class="d">Randevuların çoğu kötü niyetten değil, unutulduğu için boş kalır.</p>
+ <div class="card">🔔 Yarın 14:00 · Kesim + Fön <small>örnek</small></div></div>
+<div class="sl" id="x3"><div class="num">2</div><h2>Konumu ve yol<br>tarifini gönderin.</h2>
+ <p class="d">“Neredeydi?” diye arayan müşteri, gecikir ya da vazgeçer.</p>
+ <div class="card">📍 Yol tarifi linki onay mailinde</div></div>
+<div class="sl" id="x4"><div class="num">3</div><h2>Saati müşteriye<br>seçtirin.</h2>
+ <p class="d">Kendi seçtiği, gününe uyan saate gelmesi daha kolaydır.</p>
+ <div class="card">🗓️ Boş saatler linkte görünür</div></div>
+<div class="sl" id="x5"><div class="num">4</div><h2>Gelmeyenleri<br>not edin.</h2>
+ <p class="d">Müşteri kartına düşülen kısa bir not, bir sonraki randevuda işinizi kolaylaştırır.</p>
+ <div class="card">📝 Müşteri kartı · notlar</div></div>
+<div class="sl end" id="x6"><img src="../../brand/logo-mark.png"><h2>Dördü de<br><span class="g">RandeviON'da hazır.</span></h2>
+ <span class="btn cta">DM'den yazın 💬</span><div class="u">Bilgi ve iletişim için<br>DM üzerinden mesaj atabilirsiniz.</div></div>
+<div class="foot"><div class="brand"><img src="../../brand/logo-mark.png"><span>Randevi<span class="on">ON</span></span></div><span class="pg" id="pg"></span></div>
+<script>
+window.slide=function(n){for(let i=1;i<=6;i++)document.getElementById('x'+i).classList.toggle('act',i===n);document.getElementById('pg').textContent=n+' / 6';};slide(1);
+</script></body></html>

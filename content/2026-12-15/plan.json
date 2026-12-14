@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-15",
+  "status": "pending",
+  "items": [
+    {
+      "slot": "12:00",
+      "kind": "reel",
+      "file": "reel1.mp4",
+      "audience": "diyetisyen",
+      "format": "Maliyet hesabı",
+      "topic": "Gelmeyen danışan ayda kaça mal oluyor? 8 seans × %10 × 22 gün × 800 TL ≈ 14.080 TL (örnek hesap) → hatırlatma",
+      "audio": "videoya kilitli müzik",
+      "caption": "Diyetisyenler için online randevu: gelmeyen danışan ayda kaça mal oluyor? 💸\nÖrnek hesap: günde 8 seans, %10 gelmeme, 22 iş günü, 800 TL seans → ayda yaklaşık 14.000 TL boş kalan seans. Seanstan önce otomatik mail + WhatsApp hatırlatma bu boşlukları kapatmanın en kolay yolu.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSizde gelmeyen oranı kaç civarında? 👇\n\n#diyetisyen #beslenme #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "19:00",
+      "kind": "post",
+      "post_type": "carousel",
+      "file": "p1_1.jpg,p1_2.jpg,p1_3.jpg,p1_4.jpg,p1_5.jpg,p1_6.jpg",
+      "audience": "tüm randevulu işletmeler",
+      "format": "İpucu karuseli (6 kart)",
+      "topic": "Gelmeyen müşteriyi azaltmanın 4 yolu: bir gün önce hatırlatma, konum/yol tarifi, saati müşteriye seçtirme, gelmeyenleri not etme",
+      "caption": "Gelmeyen müşteriyi azaltmanın 4 yolu 📌 (kaydırın →)\nBir gün önce hatırlatın, konum ve yol tarifini gönderin, saati müşteriye seçtirin, gelmeyenleri not edin. Kuaförden diş kliniğine, randevuyla çalışan her işletmede işe yarar.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSizde en çok hangisi eksik? 👇 Kaydetmeyi unutmayın.\n\n#randevusistemi #onlinerandevu #işletme #kuaför #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "21:30",
+      "kind": "reel",
+      "file": "reel2.mp4",
+      "audience": "kuaför salonu (çok çalışanlı)",
+      "format": "Özellik yakın plan",
+      "topic": "“Hangi kuaför boş?” → personel bazlı takvim (Ayşe, Mert, Zeynep örnek) → müşteri kuaförünü seçer, onun boş saatlerini görür",
+      "audio": "videoya kilitli müzik",
+      "caption": "Kuaför salonu randevu sistemi: her çalışanın kendi takvimi ✂️\nMüşteri kuaförünü seçer, yalnızca onun boş saatlerini görür. “Hangi kuaför boş?” telefonları biter, çakışma olmaz.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSalonunuzda kaç kişi çalışıyor? 👇\n\n#kuaför #kuaförsalonu #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null,
+      "source": "14 Aralık yedeği (reel3)"
+    }
+  ],
+  "approved_at": null,
+  "notes": "Yeni yapı: 12:00 Reels, 19:00 post, 21:30 Reels. 21:30 Reels'i 14 Aralık yedeğinden (kuaför personel takvimi). 13 Aralık diş kliniği listesi ilk kaydetmeyi aldı → liste/ipucu içeriği karusel post olarak. Tüm Reels müzikli."
+}
