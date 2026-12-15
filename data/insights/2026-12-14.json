@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-14",
+  "measured_at": "2026-12-15T07:45+03:00",
+  "source": "Windsor.ai (Instagram), OLCUM",
+  "reels": [
+    {
+      "slot": "12:00",
+      "file": "reel1.mp4",
+      "media_id": "18055749263607060",
+      "media_reach": 9,
+      "media_views": 19,
+      "media_like_count": 3,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time_ms": 5092,
+      "media_reel_skip_rate": 0.909
+    },
+    {
+      "slot": "21:30",
+      "file": "reel4.mp4",
+      "media_id": "17965370445267296",
+      "media_reach": 6,
+      "media_views": 17,
+      "media_like_count": 4,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time_ms": 7235,
+      "media_reel_skip_rate": 0.429
+    }
+  ],
+  "posts": [
+    {
+      "slot": "19:00",
+      "type": "carousel",
+      "files": "p1_1..p1_5.jpg",
+      "media_id": "17980492320187335",
+      "media_reach": 8,
+      "media_views": 29,
+      "media_like_count": 2,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_engagement": 2
+    }
+  ]
+}
