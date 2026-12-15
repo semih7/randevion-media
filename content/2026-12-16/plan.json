@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "status": "pending",
+  "status": "approved",
   "items": [
     {
       "slot": "12:00",
@@ -39,6 +39,6 @@
       "posted_at": null
     }
   ],
-  "approved_at": null,
-  "notes": "14 Aralık verisi: sakin/duygusal kurgu en iyi tuttu (psikolog %43 geçiş) → 21:30'da aynı ton güzellik salonuyla; 12:00'de sakin SSS. Karusel kaydırılıyor → kontrol listesi karuseli. Tüm Reels müzikli (warm)."
+  "approved_at": "2026-12-15T14:27+03:00",
+  "notes": "14 Aralık verisi: sakin/duygusal kurgu en iyi tuttu (psikolog %43 geçiş) → 21:30'da aynı ton güzellik salonuyla; 12:00'de sakin SSS. Karusel kaydırılıyor → kontrol listesi karuseli. Tüm Reels müzikli (warm). Kullanıcı onayladı (uygulama ekran görüntüleri daha sonra eklenecek)."
 }
