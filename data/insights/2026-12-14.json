@@ -44,5 +44,18 @@
       "media_shares": 0,
       "media_engagement": 2
     }
-  ]
+  ],
+  "report": {
+    "generated_at": "2026-12-15T09:06+03:00",
+    "account": {
+      "2026-12-14": {
+        "reach": 11,
+        "views": 74,
+        "accounts_engaged": 4,
+        "total_interactions": 9
+      }
+    },
+    "followers_count_on_2026-12-15": 26,
+    "windsor_plan": "Trial, is_paid false"
+  }
 }

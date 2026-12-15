@@ -32,3 +32,10 @@
 - Az gösterilen diyetisyen ve güzellik Reels'leri daha iyi tuttu (%62 geçiş, 5–6 sn) → takipçiye yakın kitle içeriği izliyor.
 - Ders: ilk kare yabancıyı durdurmalı: hareket + büyük görsel (saat/takvim/rakam), tek satır yazı.
 - Story: DM çağrısı (somut link örneği) soru story'sinden iyi: çıkış 12 → 6. Yanıt hâlâ 0.
+
+## 15 Aralık 2026 (13–14 Aralık verisiyle)
+- Reels verisi Windsor'da bir gün gecikmeli geliyor; en yeni günün erişimi ilk sabah 0/çok düşük görünebilir.
+- 13 Aralık: diş kliniği (112) ve berber/kuaför önce-sonra (107) takip etmeyenlere gitti ama geçiş %88–91, izlenme ~2 sn (12 Aralık'taki desen tekrarlandı).
+- 14 Aralık: psikolog "gün bitmiyor" en iyi tutma (%43 geçiş, 7,2 sn). Veteriner (zıplayan köpek açılışı) %91 geçiş.
+- Karusel (pilates, 5 kart): 9 erişim, 30 görüntülenme → görenler kaydırıyor.
+- Takipçi 26'da sabit (10–15 Aralık).
