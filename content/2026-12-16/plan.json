@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-16",
+  "status": "pending",
+  "items": [
+    {
+      "slot": "12:00",
+      "kind": "reel",
+      "file": "reel1.mp4",
+      "audience": "diş kliniği",
+      "format": "SSS",
+      "topic": "“Yaşlı hastalarım linkle randevu alabilir mi?” → Evet, üç dokunuş; telefonla arayan da panelden eklenir, tek takvim",
+      "audio": "videoya kilitli müzik",
+      "caption": "Diş kliniği randevu sistemi: “Yaşlı hastalarım linkle randevu alabilir mi?” 👵\nEvet: tedaviyi seçer, saati seçer, onay gelir. Telefonla arayan hastanın randevusunu da panelden elle eklersiniz; hepsi aynı takvimde durur.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nHastalarınızın kaçı hâlâ telefonla randevu alıyor? 👇\n\n#dişkliniği #diştabibi #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "19:00",
+      "kind": "post",
+      "post_type": "carousel",
+      "file": "p1_1.jpg,p1_2.jpg,p1_3.jpg,p1_4.jpg,p1_5.jpg,p1_6.jpg,p1_7.jpg",
+      "audience": "tüm randevulu işletmeler",
+      "format": "Kontrol listesi karuseli (7 kart)",
+      "topic": "Online randevuya geçmeden önce hazırlanacak 5 bilgi: hizmet/süre, çalışma saatleri/molalar, çalışanlar, adres/konum, hatırlatma zamanı",
+      "caption": "Online randevuya geçmeden önce bu 5 bilgiyi hazırlayın 📝 (kaydırın →)\nHizmet listesi ve süreleri, çalışma saatleri ve molalar, kimin hangi hizmeti verdiği, adres/konum ve hatırlatma zamanı. Bunlar hazırsa randevu linkiniz hızla kurulur.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nListenin hangisi sizde hazır? 👇 Kaydetmeyi unutmayın.\n\n#randevusistemi #onlinerandevu #işletme #kuaför #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "21:30",
+      "kind": "reel",
+      "file": "reel2.mp4",
+      "audience": "güzellik salonu",
+      "format": "Duygusal “gün bitmiyor”",
+      "topic": "Son müşteri gitti, telefonda 9 mesaj (kalıcı oje, kaş, kirpik lifting) → müşteri boş saati kendisi görsün",
+      "audio": "videoya kilitli müzik",
+      "caption": "Güzellik salonları için online randevu sistemi 💅\nSon müşteri gittikten sonra “yarın kalıcı oje için yer var mı?” mesajlarına tek tek cevap yazmak yerine, müşteri hizmeti ve boş saati kendisi seçsin; onay ve hatırlatma otomatik gitsin.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSalon kapandıktan sonra kaç mesaj geliyor? 👇\n\n#güzelliksalonu #kalıcıoje #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    }
+  ],
+  "approved_at": null,
+  "notes": "14 Aralık verisi: sakin/duygusal kurgu en iyi tuttu (psikolog %43 geçiş) → 21:30'da aynı ton güzellik salonuyla; 12:00'de sakin SSS. Karusel kaydırılıyor → kontrol listesi karuseli. Tüm Reels müzikli (warm)."
+}
