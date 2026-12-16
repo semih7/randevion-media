@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-17",
+  "status": "pending",
+  "items": [
+    {
+      "slot": "12:00",
+      "kind": "reel",
+      "file": "reel1.mp4",
+      "audience": "berber",
+      "format": "Zaman hesabı (örnek hesap)",
+      "topic": "Fade yaparken kaç kez telefona bakıyorsunuz? 18 telefon × 1,5 dk ≈ 27 dakika (örnek hesap) → link, hatırlatma, tek takvim",
+      "audio": "videoya kilitli müzik",
+      "caption": "Berberler için online randevu: fade yaparken kaç kez telefona bakıyorsunuz? 📞\nÖrnek hesap: günde 18 randevu telefonu × ortalama 1,5 dakika ≈ 27 dakika. Müşteri saati linkten seçsin, onay ve hatırlatma otomatik gitsin; telefonla gelen randevu da aynı takvimde dursun.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSizde günde kaç randevu telefonu geliyor? 👇\n\n#berber #berberdükkanı #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "19:00",
+      "kind": "post",
+      "post_type": "image",
+      "file": "p1_1.jpg",
+      "audience": "tüm randevulu işletmeler (örnek: kuaför)",
+      "format": "Tek görsel: örnek arayüz",
+      "topic": "Müşterinizin gördüğü ekran bu kadar sade: hizmet + saat seçimi + onay (örnek arayüz, Atölye Saç Tasarım)",
+      "caption": "Müşterinizin gördüğü randevu ekranı bu kadar sade ✂️\nUygulama yok, üyelik yok: hizmeti seçer, boş saati seçer, onaylar. Görseldeki işletme örnek arayüzdür; linkiniz sizin hizmetleriniz ve saatlerinizle kurulur.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSizin müşterileriniz en çok hangi hizmeti seçerdi? 👇\n\n#randevusistemi #onlinerandevu #kuaför #güzelliksalonu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "21:30",
+      "kind": "reel",
+      "file": "reel2.mp4",
+      "audience": "pilates / yoga stüdyosu",
+      "format": "Önce/Sonra",
+      "topic": "Ders bitti, mesajlar başladı: reformer yer soruları, gün değişikliği, defterde çakışma → linkle üye kendi seçer, hatırlatma, çakışma yok",
+      "audio": "videoya kilitli müzik",
+      "caption": "Pilates ve yoga stüdyoları için online randevu sistemi 🧘\nDers bittikten sonra “yarın reformerde yer var mı?” mesajlarıyla uğraşmak yerine üye dersini ve saatini kendisi seçsin; dersten önce hatırlatma gitsin, çakışma olmasın.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nDers sonrası en çok hangi mesaj geliyor? 👇\n\n#pilates #reformerpilates #yoga #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null,
+      "trial_candidate": true
+    }
+  ],
+  "approved_at": null,
+  "notes": "15 Aralık verisi: erişim 11–14'e düştü (takip etmeyenlere gitmiyor). Somut rakamlı hook (diyetisyen %60) ve sakin anlatım tutuyor → 12:00 berber zaman hesabı, 21:30 pilates önce/sonra (pilates daha önce takip etmeyenlere ulaşmıştı). 21:30 Reels'i kullanıcı onaylarsa deneme Reels'i (trial_params) olarak yayınlanabilir. Post: tek görsel örnek arayüz (gerçek ekran görüntüleri gelince değiştirilecek)."
+}
