@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "status": "pending",
+  "status": "approved",
   "items": [
     {
       "slot": "12:00",
@@ -41,6 +41,6 @@
       "trial": true
     }
   ],
-  "approved_at": null,
-  "notes": "15 Aralık verisi: erişim 11–14'e düştü (takip etmeyenlere gitmiyor). Somut rakamlı hook (diyetisyen %60) ve sakin anlatım tutuyor → 12:00 berber zaman hesabı, 21:30 pilates önce/sonra (pilates daha önce takip etmeyenlere ulaşmıştı). 21:30 Reels'i kullanıcı onaylarsa deneme Reels'i (trial_params) olarak yayınlanabilir. Post: tek görsel örnek arayüz (gerçek ekran görüntüleri gelince değiştirilecek). 16 Aralık: kullanıcı tüm Reels'ların deneme Reels'i (yalnızca takip etmeyenlere, trial_params SS_PERFORMANCE) olarak yayınlanmasını istedi; postlar normal."
+  "approved_at": "2026-12-16T12:15+03:00",
+  "notes": "15 Aralık verisi: erişim 11–14'e düştü (takip etmeyenlere gitmiyor). Somut rakamlı hook (diyetisyen %60) ve sakin anlatım tutuyor → 12:00 berber zaman hesabı, 21:30 pilates önce/sonra (pilates daha önce takip etmeyenlere ulaşmıştı). 21:30 Reels'i kullanıcı onaylarsa deneme Reels'i (trial_params) olarak yayınlanabilir. Post: tek görsel örnek arayüz (gerçek ekran görüntüleri gelince değiştirilecek). 16 Aralık: kullanıcı tüm Reels'ların deneme Reels'i (yalnızca takip etmeyenlere, trial_params SS_PERFORMANCE) olarak yayınlanmasını istedi; postlar normal. Kullanıcı onayladı (Reels deneme Reels'i olarak)."
 }
