@@ -39,3 +39,9 @@
 - 14 Aralık: psikolog "gün bitmiyor" en iyi tutma (%43 geçiş, 7,2 sn). Veteriner (zıplayan köpek açılışı) %91 geçiş.
 - Karusel (pilates, 5 kart): 9 erişim, 30 görüntülenme → görenler kaydırıyor.
 - Takipçi 26'da sabit (10–15 Aralık).
+
+## 16 Aralık 2026 (14–15 Aralık verisiyle)
+- Günde 2 Reels'e geçince (14 Aralık) hesap erişimi 11–14'e düştü (10–13 Aralık: 25–256). Reels'ler takip etmeyenlere gitmiyor; yalnızca takipçiler görüyor. Neden kesin değil (az gönderi, sakin içerik, tesadüf); birkaç gün izle.
+- Öneri: Trial Reels (create_video_post trial_params, yalnızca takip etmeyenlere gösterilir) ile günde 1 Reels'i yabancı kitleye test et — kullanıcı onayı gerekli.
+- Tutma: diyetisyen maliyet %60 geçiş/6,1 sn; psikolog güncel %55/5,7 sn. Kuaför personel takvimi %88.
+- Karusel 2/2 günde 10–11 erişim, ~3 görüntülenme/kişi.
