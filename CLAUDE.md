@@ -65,7 +65,7 @@ Commit kimliği: `git -c user.name=semih7 -c user.email=55798742+semih7@users.no
 ## Instagram (Windsor.ai for Social Media bağlantısı)
 - connector `instagram`, hesap `17841446208787430` (randevion).
 - Post: tek görsel `create_image_post` `{"image_url": ".../content/D/p1_1.jpg", "caption": "..."}`; karusel `create_carousel_post` `{"image_urls": [".../p1_1.jpg", …], "caption": "..."}`.
-- Reels: action `create_video_post`, params `{"video_url": ".../reel.mp4", "caption": "...", "share_to_feed": true, "thumb_offset": 1500}`.
+- Reels: action `create_video_post`, params `{"video_url": ".../reel.mp4", "caption": "...", "share_to_feed": true, "thumb_offset": 2000, "trial_params": {"graduation_strategy": "SS_PERFORMANCE"}}`. 16 Aralık 2026'dan itibaren tüm Reels deneme Reels'i olarak yalnızca takip etmeyenlere gösterilir (kullanıcı isteği: amaç bizi bilmeyenlere ulaşmak); iyi performans gösterirse Instagram takipçilere de açar. Postlar normal yayınlanır.
 - Paylaşmadan önce URL'nin yayında olduğunu doğrula (push'tan sonra 1–2 dk bekle). Dönen media id'yi `plan.json`'a yaz, commit et.
 - Ölçüm: `get_data` ile Reels için media_reach, media_views, media_like_count, media_comments_count, media_saved, media_shares, media_reel_avg_watch_time, media_reel_skip_rate; story için story_reach, story_views, story_taps_forward, story_taps_back, story_exits, story_replies (story verisi 24 saatte silinir — süresi dolmadan kaydet). Hesap geneli: reach, views, accounts_engaged, follower_count.
 - Windsor planı: `get_current_user`. Şu an deneme sürümü (30 gün, 10 Aralık 2026 civarı başladı). `is_paid` true olursa, plan adı değişirse ya da deneme bitimine 3 gün kala kullanıcıyı mutlaka uyar: kullanıcı ücret alınacaksa 3 gün önceden haber istiyor.

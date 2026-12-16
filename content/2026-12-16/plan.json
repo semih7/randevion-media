@@ -36,9 +36,10 @@
       "audio": "videoya kilitli müzik",
       "caption": "Güzellik salonları için online randevu sistemi 💅\nSon müşteri gittikten sonra “yarın kalıcı oje için yer var mı?” mesajlarına tek tek cevap yazmak yerine, müşteri hizmeti ve boş saati kendisi seçsin; onay ve hatırlatma otomatik gitsin.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSalon kapandıktan sonra kaç mesaj geliyor? 👇\n\n#güzelliksalonu #kalıcıoje #randevusistemi #onlinerandevu #randevion",
       "media_id": null,
-      "posted_at": null
+      "posted_at": null,
+      "trial": true
     }
   ],
   "approved_at": "2026-12-15T14:27+03:00",
-  "notes": "14 Aralık verisi: sakin/duygusal kurgu en iyi tuttu (psikolog %43 geçiş) → 21:30'da aynı ton güzellik salonuyla; 12:00'de sakin SSS. Karusel kaydırılıyor → kontrol listesi karuseli. Tüm Reels müzikli (warm). Kullanıcı onayladı (uygulama ekran görüntüleri daha sonra eklenecek)."
+  "notes": "14 Aralık verisi: sakin/duygusal kurgu en iyi tuttu (psikolog %43 geçiş) → 21:30'da aynı ton güzellik salonuyla; 12:00'de sakin SSS. Karusel kaydırılıyor → kontrol listesi karuseli. Tüm Reels müzikli (warm). Kullanıcı onayladı (uygulama ekran görüntüleri daha sonra eklenecek). 16 Aralık: kullanıcı tüm Reels'ların deneme Reels'i (yalnızca takip etmeyenlere, trial_params SS_PERFORMANCE) olarak yayınlanmasını istedi; postlar normal."
 }
