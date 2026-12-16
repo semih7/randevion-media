@@ -45,3 +45,5 @@
 - Öneri: Trial Reels (create_video_post trial_params, yalnızca takip etmeyenlere gösterilir) ile günde 1 Reels'i yabancı kitleye test et — kullanıcı onayı gerekli.
 - Tutma: diyetisyen maliyet %60 geçiş/6,1 sn; psikolog güncel %55/5,7 sn. Kuaför personel takvimi %88.
 - Karusel 2/2 günde 10–11 erişim, ~3 görüntülenme/kişi.
+
+- 16 Aralık: Deneme Reels'i (trial_params) API'den reddedildi: "hesabın takipçisi deneme Reels'i için çok az" (26 takipçi). Takipçi artınca yeniden denenecek; şimdilik normal Reels.
