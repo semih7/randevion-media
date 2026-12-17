@@ -57,5 +57,24 @@
     },
     "followers_count_on_2026-12-16": 26,
     "windsor_plan": "Trial, is_paid false"
+  },
+  "update_2026-12-17": {
+    "18504734971104337": {
+      "reach": 10,
+      "views": 23,
+      "watch_ms": 5705,
+      "skip": 0.615
+    },
+    "18168367270498186": {
+      "reach": 8,
+      "views": 16,
+      "watch_ms": 3204,
+      "skip": 0.833
+    },
+    "17889665976511258": {
+      "reach": 14,
+      "views": 40,
+      "likes": 3
+    }
   }
 }
