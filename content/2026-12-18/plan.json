@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "status": "pending",
+  "status": "approved",
   "items": [
     {
       "slot": "12:00",
@@ -41,6 +41,6 @@
       "posted_at": null
     }
   ],
-  "approved_at": null,
-  "notes": "16 Aralık verisi: erişim 147'ye döndü (güzellik gün bitmiyor 113, diş 44); yabancı izleyici geçişi %76–79. Kanca tek kısa soru + hareketli büyük görsel. Reels deneme Reels'i olarak denenecek (takipçi azlığından reddedilirse normal). Karusel kaydetme almadığı için tek görsel post."
+  "approved_at": "2026-12-17T09:50+03:00",
+  "notes": "16 Aralık verisi: erişim 147'ye döndü (güzellik gün bitmiyor 113, diş 44); yabancı izleyici geçişi %76–79. Kanca tek kısa soru + hareketli büyük görsel. Reels deneme Reels'i olarak denenecek (takipçi azlığından reddedilirse normal). Karusel kaydetme almadığı için tek görsel post. Kullanıcı onayladı."
 }
