@@ -47,3 +47,9 @@
 - Karusel 2/2 günde 10–11 erişim, ~3 görüntülenme/kişi.
 
 - 16 Aralık: Deneme Reels'i (trial_params) API'den reddedildi: "hesabın takipçisi deneme Reels'i için çok az" (26 takipçi). Takipçi artınca yeniden denenecek; şimdilik normal Reels.
+
+## 17 Aralık 2026 (16 Aralık verisiyle)
+- Erişim 14'ten 147'ye döndü: güzellik "gün bitmiyor" (113) ve diş SSS (44) takip etmeyenlere gitti. 14–15 Aralık düşüşü kalıcı değildi; dağıtım günden güne dalgalanıyor.
+- Takip etmeyenlerde geçiş yine %76–79, izlenme ~3 sn. Yabancı izleyici için ilk 1 sn hâlâ en büyük sorun.
+- Karusel üçüncü kez ~11–14 erişim, ~3 görüntülenme/kişi; kaydetme 0.
+- Takipçi 7 gündür 26.

@@ -47,5 +47,18 @@
       "media_engagement": 3
     }
   ],
-  "note": "21:30 Reels deneme Reels'i olarak reddedildi (takipçi az), normal yayınlandı."
+  "note": "21:30 Reels deneme Reels'i olarak reddedildi (takipçi az), normal yayınlandı.",
+  "report": {
+    "generated_at": "2026-12-17T09:06+03:00",
+    "account": {
+      "2026-12-16": {
+        "reach": 147,
+        "views": 269,
+        "accounts_engaged": 4,
+        "total_interactions": 12
+      }
+    },
+    "followers_count_on_2026-12-17": 26,
+    "windsor_plan": "Trial, is_paid false"
+  }
 }
