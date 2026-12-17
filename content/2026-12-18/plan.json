@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-18",
+  "status": "pending",
+  "items": [
+    {
+      "slot": "12:00",
+      "kind": "reel",
+      "file": "reel1.mp4",
+      "audience": "veteriner kliniği",
+      "format": "Özellik yakın plan",
+      "topic": "Aşı günü unutuldu mu? → 1 gün önce WhatsApp hatırlatma (örnek mesaj, yol tarifi) → hasta sahibi gelir",
+      "audio": "videoya kilitli müzik",
+      "trial": true,
+      "caption": "Veteriner kliniği randevu sistemi: aşı günü unutulmasın 🔔🐾\nAşıdan bir gün önce hasta sahibine otomatik mail + WhatsApp hatırlatma gider, onay mailinde yol tarifi olur. Hatırlatma telefonlarını siz yapmazsınız.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nKliniğinizde aşı randevularının kaçı unutuluyor? 👇\n\n#veteriner #veterinerklinigi #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "19:00",
+      "kind": "post",
+      "post_type": "image",
+      "file": "p1_1.jpg",
+      "audience": "tüm randevulu işletmeler",
+      "format": "Tek görsel: örnek gece listesi",
+      "topic": "Siz kapattınız, takviminiz çalışmaya devam etti: kapalıyken linkten gelen randevular (örnek liste)",
+      "caption": "İşletmeniz kapalıyken de randevu alın 🌙\nMüşteriler akşam ve sabah erken saatlerde, sizi aramadan linkinizden randevu alır; siz güne takviminiz dolu başlarsınız. Görseldeki liste örnektir.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSize en geç kaçta randevu mesajı geldi? 👇\n\n#randevusistemi #onlinerandevu #kuaför #güzelliksalonu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "21:30",
+      "kind": "reel",
+      "file": "reel2.mp4",
+      "audience": "spa, masaj salonu",
+      "format": "Müşterinin gözünden",
+      "topic": "23:40, salon kapalı: müşteri linkten aroma masajı + cumartesi 14:00 seçer → onay maili → sabah takvimde hazır",
+      "audio": "videoya kilitli müzik",
+      "trial": true,
+      "caption": "Spa ve masaj salonları için online randevu: salon kapalıyken de randevu alın 🌙\nSaat 23:40'ta müşteriniz Instagram'daki linkinizden masajını ve saatini seçer, onay maili anında gelir. Siz sabah takviminizde hazır bulursunuz.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nMüşterileriniz en çok hangi saatlerde yazıyor? 👇\n\n#spa #masaj #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    }
+  ],
+  "approved_at": null,
+  "notes": "16 Aralık verisi: erişim 147'ye döndü (güzellik gün bitmiyor 113, diş 44); yabancı izleyici geçişi %76–79. Kanca tek kısa soru + hareketli büyük görsel. Reels deneme Reels'i olarak denenecek (takipçi azlığından reddedilirse normal). Karusel kaydetme almadığı için tek görsel post."
+}
