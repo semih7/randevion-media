@@ -53,3 +53,10 @@
 - Takip etmeyenlerde geçiş yine %76–79, izlenme ~3 sn. Yabancı izleyici için ilk 1 sn hâlâ en büyük sorun.
 - Karusel üçüncü kez ~11–14 erişim, ~3 görüntülenme/kişi; kaydetme 0.
 - Takipçi 7 gündür 26.
+
+## 18 Aralık 2026 (17 Aralık verisiyle)
+- Erişim 186 (16 Aralık 151). Takip etmeyenlere dağıtım sürüyor.
+- En iyi yabancı-izleyici tutma: berber "Kaç kez telefona bakıyorsunuz?" + sayı (112 erişim, %73 geçiş, 3,2 sn). Sorulu sayı kancası (diyetisyen %62, berber %73) çalışıyor.
+- En kötü: pilates önce/sonra yazı kartları (72 erişim, %94 geçiş, 1,4 sn). Yazı ağırlıklı önce/sonra yabancıda tutmuyor.
+- Tek görsel post: 10 erişim, 4 beğeni (karusele göre beğeni/erişim daha yüksek).
+- Takipçi 8 gündür 26; erişim takibe dönmüyor.

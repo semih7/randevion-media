@@ -47,5 +47,18 @@
       "media_engagement": 4
     }
   ],
-  "note": "İki Reels de deneme Reels'i olarak reddedildi (takipçi az), normal yayınlandı."
+  "note": "İki Reels de deneme Reels'i olarak reddedildi (takipçi az), normal yayınlandı.",
+  "report": {
+    "generated_at": "2026-12-18T09:06+03:00",
+    "account": {
+      "2026-12-17": {
+        "reach": 186,
+        "views": 264,
+        "accounts_engaged": 5,
+        "total_interactions": 19
+      }
+    },
+    "followers_count_on_2026-12-18": 26,
+    "windsor_plan": "Trial, is_paid false"
+  }
 }
