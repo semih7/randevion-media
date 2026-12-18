@@ -60,3 +60,7 @@
 - En kötü: pilates önce/sonra yazı kartları (72 erişim, %94 geçiş, 1,4 sn). Yazı ağırlıklı önce/sonra yabancıda tutmuyor.
 - Tek görsel post: 10 erişim, 4 beğeni (karusele göre beğeni/erişim daha yüksek).
 - Takipçi 8 gündür 26; erişim takibe dönmüyor.
+
+## 19 Aralık paketi (uygulanan)
+- İki Reels de "soru + büyük hareketli görsel/sayı" kancasıyla açılıyor (psikolog: boş seans ızgarası; kuaför: üst üste gelen "Yarın yer var mı?" mesajları). Önce/sonra formatı ara verildi.
+- Post tek görsel kalıyor (tek görsel 4 beğeni/10 erişim; karusel kaydetme almıyordu). Test: sektöre özel örnek arayüz (diyetisyen takvimi).

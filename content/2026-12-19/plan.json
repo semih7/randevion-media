@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-19",
+  "status": "pending",
+  "items": [
+    {
+      "slot": "12:00",
+      "kind": "reel",
+      "file": "reel1.mp4",
+      "audience": "psikolog",
+      "format": "Sorulu sayı kancası + maliyet (örnek hesap)",
+      "topic": "Bu hafta kaç seans boş kaldı? Haftalık takvimde 3 boş seans → 3 × 50 dk ≈ 150 dakika (örnek hesap) → 1 gün önce mail + WhatsApp hatırlatma",
+      "audio": "videoya kilitli müzik",
+      "trial": true,
+      "caption": "Psikologlar için online randevu sistemi: seans saatiniz boş kalmasın 🌿\nUnutulan her seans, takviminizde boş geçen 50 dakika demek. Danışanınıza seanstan bir gün önce otomatik mail + WhatsApp hatırlatma gider; danışan saatini linkten kendisi seçer.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSizin haftanızda kaç seans boş kalıyor? 👇\n\n#psikolog #psikolojikdanışmanlık #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "19:00",
+      "kind": "post",
+      "post_type": "image",
+      "file": "p1_1.jpg",
+      "audience": "diyetisyen",
+      "format": "Tek görsel: örnek takvim (hizmet süreleri)",
+      "topic": "İlk görüşme 60 dk, kontrol 30 dk: takvim her hizmetin süresini ve molayı bilir (örnek arayüz)",
+      "caption": "Diyetisyenler için randevu takvimi: ilk görüşme 60 dk, kontrol 30 dk ⏱️\nHer hizmetin süresini bir kez girersiniz; danışan linkten hizmeti seçtiğinde takvim yalnızca o süreye uyan boş saatleri gösterir, molanız da korunur. Görsel örnek arayüzdür.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nSizde ilk görüşme kaç dakika sürüyor? 👇\n\n#diyetisyen #beslenmeuzmanı #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "21:30",
+      "kind": "reel",
+      "file": "reel2.mp4",
+      "audience": "kuaför",
+      "format": "Sorulu sayı kancası + çözüm (örnek arayüz)",
+      "topic": "Günde kaç kez \"Yarın yer var mı?\" sorusunu cevaplıyorsunuz? 14 kez (örnek gün) → cevabı linkiniz versin: müşteri yarının boş saatlerini görür, 11:30'u seçer, onay maili gider",
+      "audio": "videoya kilitli müzik",
+      "trial": true,
+      "caption": "Kuaförler için online randevu: \"Yarın yer var mı?\" sorusuna son ✂️\nMüşteriniz Instagram'daki linkinizden yarının boş saatlerini kendisi görür, saatini seçer, onay maili anında gelir. Siz soruları tek tek cevaplamazsınız.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nBu soruyu sizce günde kaç kez duyuyorsunuz? 👇\n\n#kuaför #kuaförsalonu #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    }
+  ],
+  "approved_at": null,
+  "notes": "17 Aralık verisi: berber sorulu sayı kancası en iyi yabancı tutma (%73 geçiş); pilates yazı ağırlıklı önce/sonra %94. Bu yüzden iki Reels de soru + büyük hareketli sayı/görselle açılıyor, önce/sonra yok. Tek görsel post sürüyor (beğeni/erişim karuselden iyi)."
+}
