@@ -64,3 +64,8 @@
 ## 19 Aralık paketi (uygulanan)
 - İki Reels de "soru + büyük hareketli görsel/sayı" kancasıyla açılıyor (psikolog: boş seans ızgarası; kuaför: üst üste gelen "Yarın yer var mı?" mesajları). Önce/sonra formatı ara verildi.
 - Post tek görsel kalıyor (tek görsel 4 beğeni/10 erişim; karusel kaydetme almıyordu). Test: sektöre özel örnek arayüz (diyetisyen takvimi).
+
+## 19 Aralık 2026 (18 Aralık verisiyle)
+- 18 Aralık erişim 26: iki Reels de yalnızca takipçilere gitti (3. kez, 14–15 Aralık gibi). Dağıtım gün aşırı dalgalanıyor; içerikten bağımsız olabilir.
+- Küçük kitlede veteriner hatırlatma Reels'i %56 geçiş, 5,1 sn: somut örnek mesaj kartı izleniyor. Spa "müşterinin gözünden" %86 geçiş.
+- Tek görsel post 2 gündür 12–13 erişim, ~2,5 görüntülenme/kişi; tek görsel sürüyor.

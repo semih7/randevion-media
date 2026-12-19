@@ -1,0 +1,4 @@
+{
+ "reel1": {"dur": 15.4, "transitions": [2.65, 7.45, 11.25], "hits": [8.2, 9.0, 9.8], "neg": [4.7], "end": 11.25, "seed": 24, "mood": "warm"},
+ "reel2": {"dur": 15.4, "transitions": [2.65, 5.85, 11.25], "hits": [2.7, 6.6, 7.6, 8.6], "neg": [0.45], "end": 11.25, "seed": 25, "mood": "upbeat"}
+}
