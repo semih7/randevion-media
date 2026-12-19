@@ -47,5 +47,22 @@
    "type": "image"
   }
  ],
- "note": "İki Reels de deneme Reels'i olarak reddedildi (takipçi az), normal yayınlandı. İlk ölçüm: Windsor verisi ~1 gün gecikmeli, erişim artabilir."
+ "note": "İki Reels de deneme Reels'i olarak reddedildi (takipçi az), normal yayınlandı. İlk ölçüm: Windsor verisi ~1 gün gecikmeli, erişim artabilir.",
+ "report": {
+  "generated_at": "2026-12-19T09:06+03:00",
+  "account": {
+   "2026-12-18": {
+    "reach": 26,
+    "views": 113,
+    "accounts_engaged": 4,
+    "total_interactions": 12
+   },
+   "2026-12-17_refresh": {
+    "reach": 188,
+    "views": 267
+   }
+  },
+  "followers_count_on_2026-12-19": 26,
+  "windsor_plan": "Trial, is_paid false"
+ }
 }
