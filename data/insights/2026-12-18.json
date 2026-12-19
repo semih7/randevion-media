@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-18",
+ "measured_at": "2026-12-19T07:45+03:00",
+ "source": "Windsor.ai (Instagram), OLCUM",
+ "reels": [
+  {
+   "slot": "12:00",
+   "file": "reel1.mp4",
+   "media_id": "18153397594563286",
+   "media_reach": 8,
+   "media_views": 14,
+   "media_like_count": 3,
+   "media_comments_count": 0,
+   "media_saved": 0,
+   "media_shares": 0,
+   "media_engagement": 3,
+   "media_reel_avg_watch_time_ms": 5105,
+   "media_reel_skip_rate": 0.556
+  },
+  {
+   "slot": "21:30",
+   "file": "reel2.mp4",
+   "media_id": "18077686943789115",
+   "media_reach": 6,
+   "media_views": 14,
+   "media_like_count": 2,
+   "media_comments_count": 0,
+   "media_saved": 0,
+   "media_shares": 0,
+   "media_engagement": 2,
+   "media_reel_avg_watch_time_ms": 3427,
+   "media_reel_skip_rate": 0.857
+  }
+ ],
+ "posts": [
+  {
+   "slot": "19:00",
+   "file": "p1_1.jpg",
+   "media_id": "18185942683433015",
+   "media_reach": 12,
+   "media_views": 33,
+   "media_like_count": 2,
+   "media_comments_count": 0,
+   "media_saved": 0,
+   "media_shares": 0,
+   "media_engagement": 2,
+   "type": "image"
+  }
+ ],
+ "note": "İki Reels de deneme Reels'i olarak reddedildi (takipçi az), normal yayınlandı. İlk ölçüm: Windsor verisi ~1 gün gecikmeli, erişim artabilir."
+}
