@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "status": "pending",
+  "status": "approved",
   "items": [
     {
       "slot": "12:00",
@@ -41,6 +41,6 @@
       "posted_at": null
     }
   ],
-  "approved_at": null,
-  "notes": "18 Aralık: erişim 26, Reels yalnızca takipçilere gitti; küçük kitlede veteriner %56 geçiş. Sorulu kanca + büyük hareketli görsel sürüyor. Sektörler: diş, berber, güzellik (19 Aralık paketiyle çakışmasın: psikolog, diyetisyen, kuaför)."
+  "approved_at": "2026-12-20T11:51+03:00",
+  "notes": "18 Aralık: erişim 26, Reels yalnızca takipçilere gitti; küçük kitlede veteriner %56 geçiş. Sorulu kanca + büyük hareketli görsel sürüyor. Sektörler: diş, berber, güzellik (19 Aralık paketiyle çakışmasın: psikolog, diyetisyen, kuaför). Kullanıcı onayladı."
 }
