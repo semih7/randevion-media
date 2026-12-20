@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-19",
+ "measured_at": "2026-12-20T09:05+03:00",
+ "source": "Windsor.ai (Instagram), RAPOR",
+ "reels": [],
+ "posts": [],
+ "note": "Paylaşım yok: 19 Aralık paketi onay bekliyor.",
+ "report": {
+  "generated_at": "2026-12-20T09:06+03:00",
+  "account": {
+   "2026-12-19": {
+    "reach": 5,
+    "views": 19,
+    "accounts_engaged": 1,
+    "total_interactions": 2
+   }
+  },
+  "refresh_2026-12-18": {
+   "18153397594563286": {
+    "reach": 8,
+    "views": 18,
+    "like": 3,
+    "watch_ms": 4493,
+    "skip": 0.636
+   },
+   "18077686943789115": {
+    "reach": 8,
+    "views": 20,
+    "like": 3,
+    "watch_ms": 5402,
+    "skip": 0.667
+   },
+   "18185942683433015": {
+    "reach": 13,
+    "views": 39,
+    "like": 3
+   }
+  },
+  "followers_count_on_2026-12-20": 26,
+  "windsor_plan": "Trial, is_paid false"
+ }
+}

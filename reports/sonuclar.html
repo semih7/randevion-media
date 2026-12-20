@@ -195,17 +195,29 @@ const R=[
 
  ,{day:"18 Aralık 2026",short:"18 Ara",
   title:"Erişim 26'ya düştü: Reels'ler yalnızca takipçilere gösterildi",
-  lede:"18 Aralık'ta hesap erişimi 26 oldu (17 Aralık: 188). İki Reels de şimdilik yalnızca 6–8 kişiye ulaştı; bu, 14–15 Aralık'taki gibi Instagram'ın Reels'leri takip etmeyenlere göstermediği bir gün. Reels verisi bir gün gecikmeli geldiği için rakamlar artabilir. Küçük kitlede veteriner Reels'i iyi tuttu: geçiş %56, izlenme 5,1 sn. Tek görsel post 12 kişiye ulaştı, 33 görüntülenme aldı. İki Reels de deneme Reels'i olarak reddedildi ve normal yayınlandı.",
+  lede:"18 Aralık'ta hesap erişimi 26 oldu (17 Aralık: 188). İki Reels de yalnızca 8'er kişiye ulaştı; bu, 14–15 Aralık'taki gibi Instagram'ın Reels'leri takip etmeyenlere göstermediği bir gün. Küçük kitlede iki Reels de iyi tuttu: geçiş %64–67, izlenme 4,5–5,4 sn. Tek görsel post 13 kişiye ulaştı, 39 görüntülenme aldı. İki Reels de deneme Reels'i olarak reddedildi ve normal yayınlandı.",
   followers:26,followersPrev:26,
   account:{reach:26,views:113,engaged:4,interactions:12},
   reach7:[["12 Ara",256],["13 Ara",168],["14 Ara",11],["15 Ara",14],["16 Ara",151],["17 Ara",188],["18 Ara",26]],
   reels:[
-   {slot:"12:00",aud:"Veteriner",topic:"“Aşı günü unutuldu mu?” (hatırlatma yakın plan)",reach:8,views:14,like:3,com:0,save:0,share:0,watch:5.1,skip:55.6},
-   {slot:"21:30",aud:"Spa, masaj",topic:"“23:40, salon kapalı” (müşterinin gözünden)",reach:6,views:14,like:2,com:0,save:0,share:0,watch:3.4,skip:85.7}],
+   {slot:"12:00",aud:"Veteriner",topic:"“Aşı günü unutuldu mu?” (hatırlatma yakın plan)",reach:8,views:18,like:3,com:0,save:0,share:0,watch:4.5,skip:63.6},
+   {slot:"21:30",aud:"Spa, masaj",topic:"“23:40, salon kapalı” (müşterinin gözünden)",reach:8,views:20,like:3,com:0,save:0,share:0,watch:5.4,skip:66.7}],
   stories:[],
-  posts:[{slot:"19:00",type:"Tek görsel",topic:"Siz kapattınız, takviminiz çalışmaya devam etti (örnek liste)",reach:12,views:33,like:2,com:0,save:0,share:0}],
+  posts:[{slot:"19:00",type:"Tek görsel",topic:"Siz kapattınız, takviminiz çalışmaya devam etti (örnek liste)",reach:13,views:39,like:3,com:0,save:0,share:0}],
   next:[["Dağıtım yine dalgalandı","Takip etmeyenlere dağıtım 14–15 Aralık'tan sonra ikinci kez durdu. Yarınki ölçümde Reels erişimi artarsa bu sayfa güncellenecek."],["Tek görsel post istikrarlı","Tek görsel post iki gündür 12–13 kişiye ulaşıyor ve kişi başı 2–3 görüntülenme alıyor. Tek görselle devam."],["Takipçi 9 gündür 26","Deneme Reels'i de takipçi azlığından açılmıyor. Takipçi artırma önerileri (hashtag/konum, ortak gönderi, küçük reklam) sizin kararınızı bekliyor."]],
-  note:"Kaynak: Windsor.ai (Instagram), 19 Aralık 09:05 itibarıyla. En yeni günün Reels rakamları ertesi gün artabilir. Plan: Trial, ücret alınmıyor."}
+  note:"Kaynak: Windsor.ai (Instagram), 20 Aralık 09:05 itibarıyla güncellendi. Plan: Trial, ücret alınmıyor."}
+
+ ,{day:"19 Aralık 2026",short:"19 Ara",
+  title:"Paylaşım yapılmadı: 19 Aralık paketi onay beklediği için erişim 5'e indi",
+  lede:"19 Aralık paketi (psikolog Reels'i, diyetisyen postu, kuaför Reels'i) onaylanmadığı için bu gün hiçbir şey paylaşılmadı. Hesap erişimi 5, görüntülenme 19 oldu; yeni paylaşım olmayınca hesap neredeyse hiç gösterilmiyor. Önceki günün iki Reels'i ve postu takipçilerde izlenmeye devam etti.",
+  followers:26,followersPrev:26,
+  account:{reach:5,views:19,engaged:1,interactions:2},
+  reach7:[["13 Ara",168],["14 Ara",11],["15 Ara",14],["16 Ara",151],["17 Ara",188],["18 Ara",26],["19 Ara",5]],
+  reels:[],
+  stories:[],
+  posts:[],
+  next:[["Onay bekleyen paketler","19 ve 20 Aralık paketleri hazır ve onayınızı bekliyor. Onay geldiği gün paylaşımlar planlanır."],["Paylaşımsız gün erişimi","Paylaşım olmayan gün erişim 5'e indi. Erişim için düzenli paylaşım gerekiyor."],["Takipçi 10 gündür 26","Takipçi artırma önerileri (hashtag/konum, ortak gönderi, küçük reklam) sizin kararınızı bekliyor."]],
+  note:"Kaynak: Windsor.ai (Instagram), 20 Aralık 09:05 itibarıyla. Plan: Trial, ücret alınmıyor."}
 
 ];
 const $=id=>document.getElementById(id);
@@ -222,7 +234,7 @@ function show(i){
  const ks=[[nf(d.account.reach),"hesap erişimi ("+d.short+")"],[nf(sumOrNull(d.reels,"reach")),"Reels erişimi"],[r0.watch!=null?String(r0.watch).replace(".",",")+" sn":"–","ort. izlenme süresi"],[r0.skip!=null?"%"+Math.round(r0.skip):"–","ilk 3 sn'de geçen",r0.skip>60],side,[nf(d.followers),"takipçi · "+fch]];
  $("kpis").innerHTML=ks.map(k=>`<div class="k${k[2]?" warn":""}"><div class="v">${esc(k[0])}</div><div class="l">${esc(k[1])}</div></div>`).join("");
  const keep=r0.skip==null?0:Math.round(100-r0.skip);
- $("dotT").textContent=r0.skip==null?"İzlenme verisi henüz gelmedi":`100 izlenmenin ${100-keep}'i ilk 3 saniyede geçti`;
+ $("dotT").textContent=r0.skip==null?(d.reels.length?"İzlenme verisi henüz gelmedi":"Bu gün Reels paylaşılmadı"):`100 izlenmenin ${100-keep}'i ilk 3 saniyede geçti`;
  $("dots").innerHTML=Array.from({length:100},(_,j)=>`<i class="${j<keep?"keep":""}"></i>`).join("");
  const last=d.reach7[d.reach7.length-1],prev=d.reach7.slice(0,-1).reduce((a,x)=>a+x[1],0);
  $("chT").textContent=`Erişim ${esc(last[0])}: ${nf(last[1])} (önceki 6 gün toplam ${nf(prev)})`;
