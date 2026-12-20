@@ -69,3 +69,7 @@
 - 18 Aralık erişim 26: iki Reels de yalnızca takipçilere gitti (3. kez, 14–15 Aralık gibi). Dağıtım gün aşırı dalgalanıyor; içerikten bağımsız olabilir.
 - Küçük kitlede veteriner hatırlatma Reels'i %56 geçiş, 5,1 sn: somut örnek mesaj kartı izleniyor. Spa "müşterinin gözünden" %86 geçiş.
 - Tek görsel post 2 gündür 12–13 erişim, ~2,5 görüntülenme/kişi; tek görsel sürüyor.
+
+## 20 Aralık 2026 (19 Aralık verisiyle)
+- 19 Aralık'ta paylaşım yok (onay gelmedi): hesap erişimi 5. Paylaşımsız gün erişim neredeyse sıfıra iniyor.
+- 18 Aralık güncel: iki Reels takipçide %64–67 geçiş, 4,5–5,4 sn. Takipçi kitlesi içeriği izliyor; sorun yabancı dağıtımı.
