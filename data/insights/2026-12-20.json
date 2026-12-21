@@ -47,5 +47,37 @@
    "type": "image"
   }
  ],
- "note": "İki Reels de deneme Reels'i olarak reddedildi (takipçi az), normal yayınlandı. İlk ölçüm; rakamlar artabilir."
+ "note": "İki Reels de deneme Reels'i olarak reddedildi (takipçi az), normal yayınlandı. İlk ölçüm; rakamlar artabilir.",
+ "report": {
+  "generated_at": "2026-12-21T09:06+03:00",
+  "account": {
+   "2026-12-20": {
+    "reach": 222,
+    "views": 292,
+    "accounts_engaged": 6,
+    "total_interactions": 8
+   }
+  },
+  "followers_count_on_2026-12-21": 26,
+  "windsor_plan": "Trial, is_paid false",
+  "media_refresh": {
+   "17876635992646012": {
+    "reach": 110,
+    "views": 128,
+    "watch_ms": 2574,
+    "skip": 0.886
+   },
+   "18121312034017601": {
+    "reach": 118,
+    "views": 137,
+    "watch_ms": 1476,
+    "skip": 0.917
+   },
+   "18104263466080050": {
+    "reach": 10,
+    "views": 19,
+    "like": 2
+   }
+  }
+ }
 }

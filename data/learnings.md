@@ -73,3 +73,7 @@
 ## 20 Aralık 2026 (19 Aralık verisiyle)
 - 19 Aralık'ta paylaşım yok (onay gelmedi): hesap erişimi 5. Paylaşımsız gün erişim neredeyse sıfıra iniyor.
 - 18 Aralık güncel: iki Reels takipçide %64–67 geçiş, 4,5–5,4 sn. Takipçi kitlesi içeriği izliyor; sorun yabancı dağıtımı.
+
+## 21 Aralık 2026 (20 Aralık verisiyle)
+- Paylaşım dönünce erişim 5 → 222: iki Reels de takip etmeyenlere gitti (110, 118). Günlük paylaşım sürekliliği dağıtım için önemli.
+- Yeni izleyicide diş "çalan telefon + kaç kez?" %89, güzellik "uygulama mı indireceğim?" alıntı kartı %92 geçiş. Alıntı/mit kartı açılışı tutmuyor; sorulu kancalar içinde berberin "büyük sayı" versiyonu (%72) hâlâ en iyi → ilk karede rakam büyük ve önde olsun.
