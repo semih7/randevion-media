@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../templates/base.css"><style>
+.sc{position:absolute;left:84px;right:84px;top:250px;bottom:420px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.chip{margin-bottom:30px;font-size:38px}.chip i{font-size:34px}
+.hn{font-size:420px;font-weight:800;letter-spacing:-14px;line-height:.9;font-variant-numeric:tabular-nums}
+.hn small{font-size:110px;letter-spacing:-3px;color:var(--muted)}
+.hook{font-size:96px;font-weight:800;line-height:1.08;letter-spacing:-3px;margin-top:20px}
+.ttl{font-size:84px;font-weight:800;line-height:1.08;letter-spacing:-2.5px;margin-bottom:40px}
+.msgs{display:flex;flex-direction:column;gap:18px}
+.bb{align-self:flex-start;background:#fff;border-radius:36px 36px 36px 10px;padding:22px 34px;font-size:44px;font-weight:700;box-shadow:0 14px 40px rgba(60,50,160,.12)}
+.bb.me{align-self:flex-end;background:var(--navy);color:#fff;border-radius:36px 36px 10px 36px}
+.note{font-size:30px;color:#8A8DAE;margin-top:18px}
+.one{background:#fff;border-radius:40px;padding:40px 44px;box-shadow:0 24px 70px rgba(60,50,160,.14)}
+.one h3{font-size:38px;font-weight:700;color:var(--muted);margin-bottom:22px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:2px solid #EEEDF8;font-size:46px;font-weight:700}
+.row:last-of-type{border:0}
+.row em{font-style:normal;font-size:36px;color:var(--muted)}
+.ok{margin-top:26px;font-size:44px;font-weight:800;color:#10B981}
+.ex{font-size:30px;color:#8A8DAE;margin-top:18px}
+.sc.end{align-items:center;text-align:center}
+.mk{width:240px;height:240px}
+.endt{font-size:104px;font-weight:800;line-height:1.12;letter-spacing:-3px;margin-top:44px}
+.cta{margin-top:60px;height:130px;padding:0 70px;font-size:48px}
+.u{margin-top:36px;font-size:42px;font-weight:600;color:var(--muted);line-height:1.3}
+</style></head><body><div class="blob b1"></div><div class="blob b2"></div>
+<div class="sc" id="s1"><span class="chip"><i>Pilates &amp; yoga stüdyoları</i>tek ders</span>
+<div class="hn g"><span id="hn" style="font-size:inherit">1</span><small> mesaj</small></div>
+<div class="hook">Tek bir ders için<br><span class="g">bu kadar mesaj mı?</span></div></div>
+<div class="sc" id="s2"><div class="msgs">
+ <div class="bb" id="m1">Yarın reformer'da yer var mı?</div>
+ <div class="bb me" id="m2">10:00 ve 18:00 var 🙂</div>
+ <div class="bb" id="m3">18:00 olsun. Kaçta gelmeliyim?</div>
+ <div class="bb me" id="m4">17:50 yeterli, yazdım ✓</div>
+ <div class="bb" id="m5">Pardon, 19:00 olabilir mi?</div></div>
+ <div class="note" id="o2">Örnek yazışma · tek ders, 7 mesaj</div></div>
+<div class="sc" id="s3"><div class="ttl" id="t3">Linkle<br><span class="g">tek seferde biter.</span></div>
+ <div class="one" id="c3"><h3>Üyenin gördüğü</h3>
+ <div class="row">Reformer · 50 dk<em>ders</em></div>
+ <div class="row">Yarın 19:00<em>boş saat</em></div>
+ <div class="ok" id="k3">✓ Onay maili gitti · hatırlatma kuruldu</div></div>
+ <div class="ex" id="x3">Örnek arayüz</div></div>
+<div class="sc end" id="s9"><img class="mk" id="m9" src="../../brand/logo-mark.png"><div class="endt" id="e9">Mesaj değil,<br><span class="g">ders zamanı.</span></div><div class="btn cta" id="c9">DM'den yazın 💬</div><div class="u" id="u9">Bilgi ve iletişim için<br>DM üzerinden mesaj atabilirsiniz.</div></div>
+<script src="../../templates/reel-core.js"></script><script>
+window.render=function(t){
+ scene('s1',t,-1,2.8);scene('s2',t,2.45,7.6);scene('s3',t,7.25,11.4);scene('s9',t,11.05,15.4);
+ $('hn').textContent=Math.min(7,1+Math.floor(t*3.2));
+ ['m1','m2','m3','m4','m5'].forEach((id,i)=>inn(id,t,2.7+i*0.8,40));inn('o2',t,6.6,20);
+ inn('t3',t,7.4);pop('c3',t,8.1);inn('k3',t,9.2,30);inn('x3',t,9.8,20);
+ pop('m9',t,11.2);inn('e9',t,11.6);inn('c9',t,12.2);inn('u9',t,12.6,30);
+};render(0);</script></body></html>

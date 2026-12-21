@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-22",
+  "status": "pending",
+  "items": [
+    {
+      "slot": "12:00",
+      "kind": "reel",
+      "file": "reel1.mp4",
+      "audience": "veteriner kliniği",
+      "format": "Büyük sayı kancası + maliyet (örnek hesap)",
+      "topic": "Dev \"6\" + \"hasta sahibi randevuya gelmedi mi?\" → 6 randevu × 30 dk = 3 saat boş muayene (örnek hesap) → 1 gün önce mail + WhatsApp hatırlatma, yol tarifi, linkten saat",
+      "audio": "videoya kilitli müzik",
+      "trial": true,
+      "caption": "Veteriner kliniği randevu sistemi: muayene saatiniz boşa gitmesin 🐾\nHaftada 6 hasta sahibi gelmezse yaklaşık 3 saat muayene boş geçer (örnek hesap). Randevudan bir gün önce otomatik mail + WhatsApp hatırlatma gider, onay mailinde yol tarifi olur.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nKliniğinizde haftada kaç randevu boş kalıyor? 👇\n\n#veteriner #veterinerklinigi #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "19:00",
+      "kind": "post",
+      "post_type": "image",
+      "file": "p1_1.jpg",
+      "audience": "spa, masaj salonu",
+      "format": "Tek görsel: örnek onay maili",
+      "topic": "Müşteriniz yolu sormaz: onay mailinde konum var (örnek mail: aroma masajı, cumartesi 14:00, yol tarifi)",
+      "caption": "Spa ve masaj salonları için randevu onay maili: müşteriniz yolu sormaz 📍\nMüşteri linkten randevu alır almaz hizmet, saat ve yol tarifi linkini içeren onay maili otomatik gider. \"Neredesiniz?\" mesajları azalır. Görsel örnek maildir.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nMüşterileriniz en çok ne soruyor? 👇\n\n#spa #masajsalonu #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    },
+    {
+      "slot": "21:30",
+      "kind": "reel",
+      "file": "reel2.mp4",
+      "audience": "pilates / yoga stüdyosu",
+      "format": "Büyük sayı kancası + müşterinin gözünden",
+      "topic": "Dev sayaç 1→7 mesaj: \"Tek bir ders için bu kadar mesaj mı?\" → örnek reformer yazışması → linkle tek seferde: reformer 50 dk, yarın 19:00, onay maili + hatırlatma",
+      "audio": "videoya kilitli müzik",
+      "trial": true,
+      "caption": "Pilates ve yoga stüdyoları için online randevu: tek ders, tek dokunuş 🧘\n\"Yer var mı?\", \"Kaçta gelmeliyim?\", \"Saati değiştirebilir miyiz?\" Üyeniz linkten dersi ve boş saati kendisi seçer, onay maili ve hatırlatma otomatik gider.\n\nBilgi ve iletişim için DM üzerinden mesaj atabilirsiniz 💬\n\nBir ders için ortalama kaç mesajlaşıyorsunuz? 👇\n\n#pilates #reformerpilates #yoga #randevusistemi #onlinerandevu #randevion",
+      "media_id": null,
+      "posted_at": null
+    }
+  ],
+  "approved_at": null,
+  "notes": "20 Aralık: erişim 222, yeni izleyicide alıntı/mit açılışı %92 geçiş. Bu pakette iki Reels de 0. saniyede dev rakamla açılıyor (berberin %72'lik kalıbı). Sektörler: veteriner, spa, pilates."
+}
