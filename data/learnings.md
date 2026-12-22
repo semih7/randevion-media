@@ -77,3 +77,8 @@
 ## 21 Aralık 2026 (20 Aralık verisiyle)
 - Paylaşım dönünce erişim 5 → 222: iki Reels de takip etmeyenlere gitti (110, 118). Günlük paylaşım sürekliliği dağıtım için önemli.
 - Yeni izleyicide diş "çalan telefon + kaç kez?" %89, güzellik "uygulama mı indireceğim?" alıntı kartı %92 geçiş. Alıntı/mit kartı açılışı tutmuyor; sorulu kancalar içinde berberin "büyük sayı" versiyonu (%72) hâlâ en iyi → ilk karede rakam büyük ve önde olsun.
+
+## 22 Aralık 2026 (21 Aralık verisiyle)
+- 21 Aralık erişim 12: psikolog Reels'i yalnızca takipçilere gitti (8 erişim, takipçide %75 geçiş, 4,4 sn). 21:30 kuaför Reels'i oturum kesildiği için paylaşılamadı.
+- Dağıtım deseni: takip etmeyenlere açık günler 16, 17, 20 Aralık; kapalı 14, 15, 18, 19, 21. Gün içi tek Reels'te de açılıp kapanıyor.
+- 20 Aralık güncel: diş 111 / %88, güzellik 120 / %90 geçiş. Tek görsel postlar 9–13 erişim, 3–4 beğeni ile istikrarlı.

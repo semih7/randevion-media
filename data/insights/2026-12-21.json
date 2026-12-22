@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-21",
+ "measured_at": "2026-12-22T09:35+03:00",
+ "source": "Windsor.ai (Instagram), OLCUM (gecikmeli)",
+ "reels": [
+  {
+   "slot": "12:00",
+   "file": "reel1.mp4",
+   "media_id": "18173511835474313",
+   "media_reach": 8,
+   "media_views": 14,
+   "media_like_count": 3,
+   "media_comments_count": 0,
+   "media_saved": 0,
+   "media_shares": 0,
+   "media_engagement": 3,
+   "media_reel_avg_watch_time_ms": 4371,
+   "media_reel_skip_rate": 0.75
+  }
+ ],
+ "posts": [
+  {
+   "slot": "19:00",
+   "file": "p1_1.jpg",
+   "media_id": "18131031700930237",
+   "media_reach": 9,
+   "media_views": 16,
+   "media_like_count": 4,
+   "media_comments_count": 0,
+   "media_saved": 0,
+   "media_shares": 0,
+   "media_engagement": 4,
+   "type": "image"
+  }
+ ],
+ "note": "21:30 kuaför Reels'i paylaşılamadı (oturum paylaşım adımında kesildi). 12:00 Reels deneme reddedildi, normal yayınlandı.",
+ "report": {
+  "generated_at": "2026-12-22T09:36+03:00",
+  "account": {
+   "2026-12-21": {
+    "reach": 12,
+    "views": 48,
+    "accounts_engaged": 3,
+    "total_interactions": 6
+   }
+  },
+  "followers_count_on_2026-12-22": 26,
+  "windsor_plan": "Trial, is_paid false"
+ }
+}
